@@ -1401,7 +1401,8 @@
     ],
     "verifiedUrls": [],
     "antennaOnly": true,
-    "antennaPending": false
+    "antennaPending": false,
+    "image": "logos/881adf0cbf717934615ca6e98af048d4ae5eaa7f0a246d81c7872d7be59d91bb.png"
   },
   {
     "number": 41,
@@ -1531,7 +1532,7 @@
     "name": "Discovery Channel",
     "aliases": [],
     "category": "Познавательные",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "rank": 1045,
     "excluded": true,
     "checked": false,
@@ -1544,7 +1545,8 @@
     ],
     "verifiedUrls": [],
     "antennaOnly": true,
-    "antennaPending": false
+    "antennaPending": false,
+    "image": "logos/1898015e9791a0bd230ab0efe63a043752fe9678df083beeb51fdd5d74537f12.png"
   },
   {
     "number": 46,
@@ -1999,7 +2001,7 @@
     "name": "Bridge TV",
     "aliases": [],
     "category": "Музыка",
-    "cardColor": "#eeeef2",
+    "cardColor": "#FFFFFF",
     "iptvId": "BRIDGE.ru",
     "playbackPrimary": "http://194.143.148.28:8080/RT_DOC/index.m3u8",
     "rank": 1063,
@@ -2048,7 +2050,7 @@
     "name": "Жара TV",
     "aliases": [],
     "category": "Музыка",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "rank": 1065,
     "excluded": true,
     "checked": false,
@@ -2056,7 +2058,8 @@
     "urls": [],
     "verifiedUrls": [],
     "antennaOnly": true,
-    "antennaPending": false
+    "antennaPending": false,
+    "image": "logos/c8709e00e676169443e4af97c1353ca2ba152619f632463e8917069f392facdf.png"
   },
   {
     "number": 66,
@@ -2865,7 +2868,7 @@
     "name": "BRIDGE Classic",
     "aliases": [],
     "category": "Музыка",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "BRIDGEClassic.ru",
     "rank": 1107,
     "excluded": true,
@@ -2885,7 +2888,7 @@
     "name": "BRIDGE Dance",
     "aliases": [],
     "category": "Музыка",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "BRIDGEDance.ru",
     "rank": 1108,
     "excluded": true,
@@ -2899,7 +2902,7 @@
     "name": "BRIDGE Deluxe",
     "aliases": [],
     "category": "Музыка",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "BRIDGEDeluxe.ru",
     "rank": 1109,
     "excluded": true,
@@ -2921,7 +2924,7 @@
     "name": "BRIDGE Hits",
     "aliases": [],
     "category": "Музыка",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "BRIDGEHits.ru",
     "rank": 1110,
     "excluded": true,
@@ -2942,7 +2945,7 @@
     "name": "BRIDGE Jazz",
     "aliases": [],
     "category": "Музыка",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "BRIDGEJazz.ru",
     "rank": 1111,
     "excluded": true,
@@ -2956,7 +2959,7 @@
     "name": "BRIDGE Rap",
     "aliases": [],
     "category": "Музыка",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "BRIDGERap.ru",
     "rank": 1112,
     "excluded": true,
@@ -2970,7 +2973,7 @@
     "name": "BRIDGE RNB",
     "aliases": [],
     "category": "Музыка",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "BRIDGERNB.ru",
     "rank": 1113,
     "excluded": true,
@@ -2984,7 +2987,7 @@
     "name": "BRIDGE Rock",
     "aliases": [],
     "category": "Музыка",
-    "cardColor": "#eeeef2",
+    "cardColor": "#FFFFFF",
     "iptvId": "BRIDGERock.ru",
     "playbackPrimary": "http://178.134.1.158:8081/BRIDGEROCK/index.m3u8",
     "rank": 1114,
@@ -3005,7 +3008,7 @@
     "name": "BRIDGE Soul",
     "aliases": [],
     "category": "Музыка",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "BRIDGESoul.ru",
     "rank": 1115,
     "excluded": true,
@@ -3019,7 +3022,7 @@
     "name": "BRIDGE Symphony",
     "aliases": [],
     "category": "Музыка",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "BRIDGESymphony.ru",
     "rank": 1116,
     "excluded": true,
@@ -3033,7 +3036,7 @@
     "name": "BRIDGE Vostok",
     "aliases": [],
     "category": "Музыка",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "BRIDGEVostok.ru",
     "rank": 1117,
     "excluded": true,
@@ -3748,7 +3751,7 @@
     "name": "DocuBox Russia",
     "aliases": [],
     "category": "Развлекательные",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "DocuBox.nl",
     "playbackPrimary": "https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8",
     "rank": 1153,
@@ -3830,10 +3833,12 @@
   },
   {
     "number": 158,
-    "name": "Duma TV",
-    "aliases": [],
+    "name": "Дума ТВ",
+    "aliases": [
+      "Duma TV"
+    ],
     "category": "Развлекательные",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "DumaTV.ru",
     "playbackPrimary": "http://185.23.80.23:8080/DumaTV/index.m3u8",
     "rank": 1158,
@@ -4130,8 +4135,10 @@
   },
   {
     "number": 174,
-    "name": "Govorit Moskva",
-    "aliases": [],
+    "name": "Говорит Москва",
+    "aliases": [
+      "Govorit Moskva"
+    ],
     "category": "Развлекательные",
     "cardColor": "#222b3a",
     "iptvId": "GovoritMoskva.ru",
@@ -4722,7 +4729,8 @@
     "verifiedUrls": [
       "https://live-3.otcnet.ru/congresstv/index.m3u8",
       "https://stitch.teletarget.ru/api/v1/hls/504/158/index.m3u8"
-    ]
+    ],
+    "image": "logos/14ec071c938a654ecbdbfe32d6e7d3cb5750736f661983ee4b633cdaf23572d5.png"
   },
   {
     "number": 205,
@@ -5448,8 +5456,10 @@
   },
   {
     "number": 243,
-    "name": "Nasha Tema",
-    "aliases": [],
+    "name": "Наша тема",
+    "aliases": [
+      "Nasha Tema"
+    ],
     "category": "Развлекательные",
     "cardColor": "#151820",
     "iptvId": "NashaTema.ru",
@@ -5544,8 +5554,10 @@
   },
   {
     "number": 248,
-    "name": "Nostalgia",
-    "aliases": [],
+    "name": "Ностальгия",
+    "aliases": [
+      "Nostalgia"
+    ],
     "category": "Развлекательные",
     "cardColor": "#151820",
     "iptvId": "Nostalgia.ru",
@@ -5754,7 +5766,7 @@
     "verifiedUrls": [
       "https://cdn.ntv.ru/th_style/playlist.m3u8"
     ],
-    "image": "logos/fc7b9914b00bbbec4f26590c7922fe9fec4f08505204dc50fa67a2505eac76ce.png"
+    "image": "logos/0a5e72bcfaa729958db90affa6da99e9f22d3123a965dae5692d09ef61d2135d.png"
   },
   {
     "number": 259,
@@ -6081,8 +6093,10 @@
   },
   {
     "number": 276,
-    "name": "Pobeda",
-    "aliases": [],
+    "name": "Победа",
+    "aliases": [
+      "Pobeda"
+    ],
     "category": "Развлекательные",
     "cardColor": "#151820",
     "iptvId": "Pobeda.ru",
@@ -6904,7 +6918,7 @@
       "https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8",
       "https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8"
     ],
-    "image": "logos/af09df580cd2d4d66606ccd6b98b80b8a1e4d4d9adeee673ba274d8d446d2164.png"
+    "image": "logos/e3f0903620bb20875da8f76d96e48f159d8fefcbd6d755d49d6184dd9a56413b.png"
   },
   {
     "number": 319,
@@ -6928,7 +6942,7 @@
       "https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8",
       "https://stream.smotrim.ru/hls/fasttv06/playlist_3.m3u8"
     ],
-    "image": "logos/38931c824a5a2a805096e66e85ffd870f81d317d0f7ea716c594bbd31e833d0b.png"
+    "image": "logos/f07fba993bb4246a96cce2e58aae3137206a47161ffe3489916af6c107363d54.png"
   },
   {
     "number": 320,
@@ -6950,7 +6964,7 @@
     "verifiedUrls": [
       "https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8"
     ],
-    "image": "logos/ef9c071096b8b60f48c3e7fc54cf37b0fa8c657d7f2248a200f86d5aea1648be.png"
+    "image": "logos/909585567d7a7a249757168bdda974a70d3d528065ddd0c7c0e3b3791b29da89.png"
   },
   {
     "number": 321,
@@ -6972,7 +6986,7 @@
     "verifiedUrls": [
       "https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8"
     ],
-    "image": "logos/5c4bf6c70340183406762c4c5feafb6a66f3f278dfba7485a99864476ee930de.png"
+    "image": "logos/af11e3455a4992f9180bc81822fddefa8ad9b9823361a6d5936bf17098c4e49c.png"
   },
   {
     "number": 322,
@@ -6996,7 +7010,7 @@
       "https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8",
       "https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8"
     ],
-    "image": "logos/accfeb1696badff7dd59fd5f9a3142e5a8acf92c8e9cae79731647c87bf1eb84.png"
+    "image": "logos/6c5522f500663146868d09973c5ac83e5601929b091d033c3ae5c4396e1710d7.png"
   },
   {
     "number": 323,
@@ -7020,7 +7034,7 @@
       "https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8",
       "https://stream.smotrim.ru/hls/fasttv01/playlist_2.m3u8"
     ],
-    "image": "logos/fab0a4689995588d2bb5c84d2b43c3a1f1f7e376da0e1a3383582edfb64c6d9d.png"
+    "image": "logos/f4ac233b4926819e37e7b85e93c2617593725500ff9cf987ea525f97fd9378bd.png"
   },
   {
     "number": 324,
@@ -7044,7 +7058,7 @@
       "https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8",
       "https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8"
     ],
-    "image": "logos/f0f4472e2b273f5e875f182737734edb859dd61411b0bc57edbe879666b3da73.png"
+    "image": "logos/f46d8b45f142c8c11559b7bde48db3f2ee118fd0e947ae954a9307cce36f6b71.png"
   },
   {
     "number": 325,
@@ -7068,7 +7082,7 @@
       "https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8",
       "https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8"
     ],
-    "image": "logos/7a8253800804537b9ac7d7b26408c73cd3125384b18d7ac73f41cfa991842be2.png"
+    "image": "logos/ec5d090b2c4a4cd53e18885ef3c49f4da5780c0789bf472e5cdc4dd3363110b2.png"
   },
   {
     "number": 326,
@@ -7090,7 +7104,7 @@
     "verifiedUrls": [
       "https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8"
     ],
-    "image": "logos/4411c1e0cdabefb1534fd25dea65bbb6fefda8406bea4c5f661ba098ce334d5f.png"
+    "image": "logos/e795b736a882ca6f7d2ca16d0702d752da1af596a6d3842a1ff6c2ba247f51f6.png"
   },
   {
     "number": 327,
@@ -7193,7 +7207,7 @@
     "cardColor": "#242222",
     "iptvId": "SolovyovLive.ru",
     "playbackPrimary": "https://stream.smotrim.ru/hls2/solovievlive/playlist_3.m3u8",
-    "rank": 1331,
+    "rank": 1294,
     "excluded": false,
     "checked": true,
     "transliteration": "solovyov live",
@@ -7288,8 +7302,10 @@
   },
   {
     "number": 336,
-    "name": "Sportivnyy",
-    "aliases": [],
+    "name": "Спортивный",
+    "aliases": [
+      "Sportivnyy"
+    ],
     "category": "Спорт",
     "cardColor": "#151820",
     "iptvId": "Sportivnyy.ru",
@@ -7353,7 +7369,7 @@
     "name": "START Air",
     "aliases": [],
     "category": "Развлекательные",
-    "cardColor": "#151820",
+    "cardColor": "#000000",
     "iptvId": "STARTAir.ru",
     "rank": 1339,
     "excluded": true,
@@ -7392,7 +7408,7 @@
     "name": "START World",
     "aliases": [],
     "category": "Развлекательные",
-    "cardColor": "#151820",
+    "cardColor": "#000000",
     "iptvId": "STARTWorld.ru",
     "rank": 1341,
     "excluded": true,
@@ -7902,7 +7918,7 @@
     "name": "Travel+Adventure",
     "aliases": [],
     "category": "Развлекательные",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "TravelPlusAdventure.ru",
     "rank": 1368,
     "excluded": true,
