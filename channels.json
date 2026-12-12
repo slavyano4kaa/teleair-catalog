@@ -971,7 +971,9 @@
       "http://92.100.39.32:2289/play/Detektiv/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/0590820454fd49d305d7b599ec2839f6a79af5a3ad0268d9a3814b57cca7aa61.png"
+    "image": "logos/0590820454fd49d305d7b599ec2839f6a79af5a3ad0268d9a3814b57cca7aa61.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 25,
@@ -1044,7 +1046,9 @@
       "http://streaming-iptv.voka.tv/eyJvc19uYW1lIjoiV2luZG93cyIsInVzZXJfdWlkIjoiYW5vbnltb3VzXzBmZDgwYmY0LTMxMDctNDkyMy05ODQ5LTFmMTg5MzljMzc0NyIsInByb3RvY29sIjoiaGxzIiwiZHJtIjoic3BidHZjYXMiLCJzZXNzaW9uX2lkIjoiOTc3MTM3YzQtMTk4OS00N2Y0LThhNGEtNTgyMDg2MGM5NmFlIiwiZG9tYWluX25hbWUiOiJzdHJlYW1pbmctaXB0di52b2thLnR2IiwiaXBfYWRkcmVzcyI6IjEyOC42OS4xNzguNjUiLCJleHBpcmF0aW9uX2RhdGUiOiIyMDIzLTA2LTI5VDE4OjUyOjI3WiIsInN0cmVhbV9uYW1lIjoiNzkiLCJzdHJlYW1fcGF0aCI6Ii9pcF92NSIsImRhdGFjZW50ZXIiOiJpbnQiLCJwcm9qZWN0Ijoidm9rYV9wcm9kdWN0aW9uIn0%3D/MCwCFC9aZ7Ll6WEw0jA5tMNTmKn189B0AhQ-vcSx4ngrZMYpX20m4IFYRO5obw%3D%3D/ip_v5/79.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/8427bbe50977720477aa56a37eff6e2f36bfd02f7fb42f90a4059f54178a4494.png"
+    "image": "logos/8427bbe50977720477aa56a37eff6e2f36bfd02f7fb42f90a4059f54178a4494.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 28,
@@ -1222,7 +1226,9 @@
       "http://92.100.39.32:2289/play/Sarafan/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/81b5500b9dbfb3ac582c22da2d9e26e1b88b796314a80f6b960039050b1c90eb.png"
+    "image": "logos/81b5500b9dbfb3ac582c22da2d9e26e1b88b796314a80f6b960039050b1c90eb.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 35,
@@ -1280,7 +1286,9 @@
       "http://streaming-iptv.voka.tv/eyJvc19uYW1lIjoiV2luZG93cyIsInVzZXJfdWlkIjoiYW5vbnltb3VzXzBmZDgwYmY0LTMxMDctNDkyMy05ODQ5LTFmMTg5MzljMzc0NyIsInByb3RvY29sIjoiaGxzIiwiZHJtIjoic3BidHZjYXMiLCJzZXNzaW9uX2lkIjoiODMyMzQ3YzQtOGQ1MC00Y2U0LWE5ZGYtZmY4MTYwNTU5MjI5IiwiZG9tYWluX25hbWUiOiJzdHJlYW1pbmctaXB0di52b2thLnR2IiwiaXBfYWRkcmVzcyI6IjEyOC42OS4xNzguNjUiLCJleHBpcmF0aW9uX2RhdGUiOiIyMDIzLTA2LTI5VDE4OjUyOjU1WiIsInN0cmVhbV9uYW1lIjoiMjE2NCIsInN0cmVhbV9wYXRoIjoiL2lwX3Y1IiwiZGF0YWNlbnRlciI6ImludCIsInByb2plY3QiOiJ2b2thX3Byb2R1Y3Rpb24ifQ%3D%3D/MC0CFES9bpXIxMdpByU7iZ9374M2diIZAhUAiVf-oJYLEuSnwqHKdmWwrVS4dx4%3D/ip_v5/2164.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/c9c3a1b44f7106a0137a4c927a7c7760bb300ec5ccc20830bf7c652e486d9460.png"
+    "image": "logos/c9c3a1b44f7106a0137a4c927a7c7760bb300ec5ccc20830bf7c652e486d9460.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 37,
@@ -1369,7 +1377,9 @@
       "https://autopilot.catcast.tv/content/38850/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/05f2961196edebe5b180f28556382700031e071e925df61dbf207df7a337c98c.png"
+    "image": "logos/05f2961196edebe5b180f28556382700031e071e925df61dbf207df7a337c98c.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 40,
@@ -1389,7 +1399,9 @@
       "http://192.162.64.99:4000/play/a06e/index.m3u8",
       "http://streamer1.ruslanatv.ru/russia/detskiy_mir_2023/playlist.m3u8"
     ],
-    "verifiedUrls": []
+    "verifiedUrls": [],
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 41,
@@ -1417,7 +1429,9 @@
       "http://92.100.39.32:2289/play/a03s/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/437354188840cb25684d065c37528a981e2926dcbee0f4cc87b4b761769655af.png"
+    "image": "logos/437354188840cb25684d065c37528a981e2926dcbee0f4cc87b4b761769655af.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 42,
@@ -1437,7 +1451,9 @@
       "https://livetv.mylifeisgood.ml/channels/ryjii.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/a4459fe5788fcc551fe20f6c5556be75bb67dbbc255b8f20f47eb6782ed3bb04.png"
+    "image": "logos/a4459fe5788fcc551fe20f6c5556be75bb67dbbc255b8f20f47eb6782ed3bb04.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 43,
@@ -1460,7 +1476,9 @@
       "https://livetv.mylifeisgood.ml/channels/gulli.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/44341e5aa44bcb3a64846c7b3cef53ad901e8cd4cf914a320fbffb509a61335b.png"
+    "image": "logos/44341e5aa44bcb3a64846c7b3cef53ad901e8cd4cf914a320fbffb509a61335b.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 44,
@@ -1524,7 +1542,9 @@
       "http://streaming-iptv.voka.tv/eyJvc19uYW1lIjoiV2luZG93cyIsInVzZXJfdWlkIjoiYW5vbnltb3VzXzBmZDgwYmY0LTMxMDctNDkyMy05ODQ5LTFmMTg5MzljMzc0NyIsInByb3RvY29sIjoiaGxzIiwiZHJtIjoic3BidHZjYXMiLCJzZXNzaW9uX2lkIjoiNjM4NGI4NzgtNmY3NC00MDY3LTljZWUtMmY3Yzg4YzIzNzFiIiwiZG9tYWluX25hbWUiOiJzdHJlYW1pbmctaXB0di52b2thLnR2IiwiaXBfYWRkcmVzcyI6IjEyOC42OS4xNzguNjUiLCJleHBpcmF0aW9uX2RhdGUiOiIyMDIzLTA2LTI5VDE4OjUxOjQ3WiIsInN0cmVhbV9uYW1lIjoiNTExNSIsInN0cmVhbV9wYXRoIjoiL2lwX3Y1IiwiZGF0YWNlbnRlciI6ImludCIsInByb2plY3QiOiJ2b2thX3Byb2R1Y3Rpb24ifQ%3D%3D/MCwCFC1NISgfMcVd57IPKTirLXtw8Vv4AhQF7z0h1SYiCwq4yksQG3zZdZSQCw%3D%3D/ip_v5/5115.m3u8",
       "https://livetv.mylifeisgood.ml/channels/discovery.m3u8"
     ],
-    "verifiedUrls": []
+    "verifiedUrls": [],
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 46,
@@ -1544,7 +1564,9 @@
       "https://sc.id-tv.kz:443/NatGeogHD_34_35.m3u8",
       "http://92.100.39.32:2289/play/NatGeo/index.m3u8"
     ],
-    "verifiedUrls": []
+    "verifiedUrls": [],
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 47,
@@ -1563,7 +1585,9 @@
       "http://streaming-iptv.voka.tv/eyJvc19uYW1lIjoiV2luZG93cyIsInVzZXJfdWlkIjoiYW5vbnltb3VzXzBmZDgwYmY0LTMxMDctNDkyMy05ODQ5LTFmMTg5MzljMzc0NyIsInByb3RvY29sIjoiaGxzIiwiZHJtIjoic3BidHZjYXMiLCJzZXNzaW9uX2lkIjoiY2JlNzFlNzktMjU0YS00OWNmLWIyMzctNDlmMmUxNDUyY2QxIiwiZG9tYWluX25hbWUiOiJzdHJlYW1pbmctaXB0di52b2thLnR2IiwiaXBfYWRkcmVzcyI6IjEyOC42OS4xNzguNjUiLCJleHBpcmF0aW9uX2RhdGUiOiIyMDIzLTA2LTI5VDE4OjUxOjQxWiIsInN0cmVhbV9uYW1lIjoiMzE1OCIsInN0cmVhbV9wYXRoIjoiL2lwX3Y1IiwiZGF0YWNlbnRlciI6ImludCIsInByb2plY3QiOiJ2b2thX3Byb2R1Y3Rpb24ifQ%3D%3D/MCwCFG2ay3JkwGV2AXDaXdx5fLbn6_SWAhQf7rWlHWwyRc81Iuf81FZMNWUCxw%3D%3D/ip_v5/3158.m3u8",
       "https://livetv.mylifeisgood.ml/channels/animalplanethd.m3u8"
     ],
-    "verifiedUrls": []
+    "verifiedUrls": [],
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 48,
@@ -1581,7 +1605,9 @@
       "http://streamer1.ruslanatv.ru/russia/history_2023/playlist.m3u8",
       "https://sc.id-tv.kz/HistoryHD_36_37.m3u8"
     ],
-    "verifiedUrls": []
+    "verifiedUrls": [],
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 49,
@@ -1607,7 +1633,9 @@
       "https://livetv.mylifeisgood.ml/channels/myplanet.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/499d8f6150dad3830ffeacbab6f6313bbbf07c0767fffec6586bc9b8ee4ca497.png"
+    "image": "logos/499d8f6150dad3830ffeacbab6f6313bbbf07c0767fffec6586bc9b8ee4ca497.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 50,
@@ -1854,7 +1882,9 @@
       "http://streaming-iptv.voka.tv/eyJvc19uYW1lIjoiV2luZG93cyIsInVzZXJfdWlkIjoiYW5vbnltb3VzXzBmZDgwYmY0LTMxMDctNDkyMy05ODQ5LTFmMTg5MzljMzc0NyIsInByb3RvY29sIjoiaGxzIiwiZHJtIjoic3BidHZjYXMiLCJzZXNzaW9uX2lkIjoiNTUxMWYzOWItMjczZS00ZjA4LTg0ODYtMDk2MTE1OTQxNjgxIiwiZG9tYWluX25hbWUiOiJzdHJlYW1pbmctaXB0di52b2thLnR2IiwiaXBfYWRkcmVzcyI6IjEyOC42OS4xNzguNjUiLCJleHBpcmF0aW9uX2RhdGUiOiIyMDIzLTA2LTI5VDE4OjUzOjQ4WiIsInN0cmVhbV9uYW1lIjoiMTQ0NiIsInN0cmVhbV9wYXRoIjoiL2lwX3Y1IiwiZGF0YWNlbnRlciI6ImludCIsInByb2plY3QiOiJ2b2thX3Byb2R1Y3Rpb24ifQ%3D%3D/MCwCFASz6aGnoz2opT2LjWQNL17Xw1VoAhRqDY_nNkeI0NHml8Bo7OQI9hBWwQ%3D%3D/ip_v5/1446.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/13d154cc3c4bf4f56edc184cd3286362a2ebb36e27be9811b7048bab341727f8.png"
+    "image": "logos/13d154cc3c4bf4f56edc184cd3286362a2ebb36e27be9811b7048bab341727f8.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 60,
@@ -2006,7 +2036,9 @@
       "http://192.162.64.222:4000/play/a06o/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/5899158f1ccf573762bee3ecaab75822625528f80c4104de7b1080680f2eb597.png"
+    "image": "logos/5899158f1ccf573762bee3ecaab75822625528f80c4104de7b1080680f2eb597.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 65,
@@ -2019,7 +2051,9 @@
     "checked": false,
     "transliteration": "zhara tv",
     "urls": [],
-    "verifiedUrls": []
+    "verifiedUrls": [],
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 66,
@@ -2255,7 +2289,9 @@
     "verifiedUrls": [
       "http://178.134.1.158:8081/red/index.m3u8"
     ],
-    "image": "logos/29fa102dd3b9613f119bb1c0f854ad755f9ebdda33b51a9c80b23cb9c45a7571.png"
+    "image": "logos/29fa102dd3b9613f119bb1c0f854ad755f9ebdda33b51a9c80b23cb9c45a7571.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 79,
@@ -2277,7 +2313,9 @@
       "http://92.100.39.32:2289/play/a09k/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/d57b4f272c85680857a3b7a1312d130d866537438b97294c16d1a6f59040d563.png"
+    "image": "logos/d57b4f272c85680857a3b7a1312d130d866537438b97294c16d1a6f59040d563.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 80,
@@ -2312,7 +2350,9 @@
       "http://192.162.64.99:5200/play/a027/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/535f45ceae1663b531f72059b80a5aa68a934e0880a0150334e8023fed195426.png"
+    "image": "logos/535f45ceae1663b531f72059b80a5aa68a934e0880a0150334e8023fed195426.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 82,
@@ -2391,7 +2431,9 @@
       "http://streaming-iptv.voka.tv/eyJvc19uYW1lIjoiV2luZG93cyIsInVzZXJfdWlkIjoiYW5vbnltb3VzXzBmZDgwYmY0LTMxMDctNDkyMy05ODQ5LTFmMTg5MzljMzc0NyIsInByb3RvY29sIjoiaGxzIiwiZHJtIjoic3BidHZjYXMiLCJzZXNzaW9uX2lkIjoiMjY1ZTdlZmItMGRhMS00MGVmLWI0OWMtMWM4ZTUxNTFmMzNhIiwiZG9tYWluX25hbWUiOiJzdHJlYW1pbmctaXB0di52b2thLnR2IiwiaXBfYWRkcmVzcyI6IjEyOC42OS4xNzguNjUiLCJleHBpcmF0aW9uX2RhdGUiOiIyMDIzLTA2LTI5VDE4OjUyOjEzWiIsInN0cmVhbV9uYW1lIjoiMTY2MiIsInN0cmVhbV9wYXRoIjoiL2lwX3Y1IiwiZGF0YWNlbnRlciI6ImludCIsInByb2plY3QiOiJ2b2thX3Byb2R1Y3Rpb24ifQ%3D%3D/MCwCFDKDkJfQ-ArL9fvj3Na6tnuo7rW1AhQjo2-WydBdS3WkYL4-PDJb_7tM3w%3D%3D/ip_v5/1662.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/b65975f7c554c8840ad7404cea74e193ccaa8f4a14401cdd272fea4c9da63818.png"
+    "image": "logos/b65975f7c554c8840ad7404cea74e193ccaa8f4a14401cdd272fea4c9da63818.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 86,
@@ -2411,7 +2453,9 @@
       "http://92.100.39.32:2289/play/a091/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/6cc182a9849b5ae66cefbc537c1df7c30b8c810ccbe5947fadd61fccac487e97.png"
+    "image": "logos/6cc182a9849b5ae66cefbc537c1df7c30b8c810ccbe5947fadd61fccac487e97.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 87,
@@ -2452,7 +2496,9 @@
       "http://92.100.39.32:2289/play/Ani/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/a84e624e8c641138f26e2f6b114747df6619e645ea7c7bfe286469700ae6b540.png"
+    "image": "logos/a84e624e8c641138f26e2f6b114747df6619e645ea7c7bfe286469700ae6b540.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 89,
@@ -2749,7 +2795,9 @@
       "http://92.100.39.32:2289/play/a09h/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/e98342a8e750f4c831ec6f0a37b6b733e6f3768e715dacbad11729bd7ca00db5.png"
+    "image": "logos/e98342a8e750f4c831ec6f0a37b6b733e6f3768e715dacbad11729bd7ca00db5.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 104,
@@ -2825,7 +2873,9 @@
       "http://77.235.1.19:8000/play/a04e/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/0ab7ca6c1239edc7b2c42e9c3ee60a3e517ad75d98a4e45d553cf40e224b7373.png"
+    "image": "logos/0ab7ca6c1239edc7b2c42e9c3ee60a3e517ad75d98a4e45d553cf40e224b7373.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 108,
@@ -2859,7 +2909,9 @@
       "http://178.212.71.253:8000/play/98/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/6840919f934baa698e38679bc08d988f69e62a001fa8d78047bb07073cb8e782.png"
+    "image": "logos/6840919f934baa698e38679bc08d988f69e62a001fa8d78047bb07073cb8e782.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 110,
@@ -2878,7 +2930,9 @@
       "http://178.212.71.253:8000/play/134/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/4209f58ad710a02dd8c4fd1550e4d792ef7c224f261f962ef3539290b10281e6.png"
+    "image": "logos/4209f58ad710a02dd8c4fd1550e4d792ef7c224f261f962ef3539290b10281e6.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 111,
@@ -3141,7 +3195,9 @@
       "http://streaming-iptv.voka.tv/eyJvc19uYW1lIjoiV2luZG93cyIsInVzZXJfdWlkIjoiYW5vbnltb3VzXzBmZDgwYmY0LTMxMDctNDkyMy05ODQ5LTFmMTg5MzljMzc0NyIsInByb3RvY29sIjoiaGxzIiwiZHJtIjoic3BidHZjYXMiLCJzZXNzaW9uX2lkIjoiZjM0NDlmNTMtZDhjZS00YTY2LWJkY2MtYTYwYzFkNjBlNDEyIiwiZG9tYWluX25hbWUiOiJzdHJlYW1pbmctaXB0di52b2thLnR2IiwiaXBfYWRkcmVzcyI6IjEyOC42OS4xNzguNjUiLCJleHBpcmF0aW9uX2RhdGUiOiIyMDIzLTA2LTI5VDE4OjUyOjE1WiIsInN0cmVhbV9uYW1lIjoiMzg3MCIsInN0cmVhbV9wYXRoIjoiL2lwX3Y1IiwiZGF0YWNlbnRlciI6ImludCIsInByb2plY3QiOiJ2b2thX3Byb2R1Y3Rpb24ifQ%3D%3D/MCwCFHmhwcYtOEK01unR4Gq3Q1kf8yb7AhQskzKNNuKzgvpnUfbtnq-c5A4uow%3D%3D/ip_v5/3870.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/04ec9fa7aec4fc5f5b484b68214a14c2ce3b3606578539b068b96f876969eb84.png"
+    "image": "logos/04ec9fa7aec4fc5f5b484b68214a14c2ce3b3606578539b068b96f876969eb84.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 126,
@@ -3598,7 +3654,9 @@
       "https://livetv.mylifeisgood.ml/channels/davinci.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/9209629a76ac7694584bdfb8a55a0d51006f1a5b06fa47c6f07b8c1e259571d7.png"
+    "image": "logos/9209629a76ac7694584bdfb8a55a0d51006f1a5b06fa47c6f07b8c1e259571d7.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 149,
@@ -3678,7 +3736,9 @@
     "verifiedUrls": [
       "http://178.134.1.158:8081/doktor/index.m3u8"
     ],
-    "image": "logos/f871e1191f65819f0d4c62a27b380aed4978c28471885c989827aec94b01defc.png"
+    "image": "logos/f871e1191f65819f0d4c62a27b380aed4978c28471885c989827aec94b01defc.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 153,
@@ -3761,7 +3821,9 @@
     "transliteration": "dorama",
     "urls": [],
     "verifiedUrls": [],
-    "image": "logos/364434af7758c28b66188179f90b87abefe4a2a367629d19a1096a7eb1d4114e.png"
+    "image": "logos/364434af7758c28b66188179f90b87abefe4a2a367629d19a1096a7eb1d4114e.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 158,
@@ -3950,7 +4012,9 @@
     "verifiedUrls": [
       "https://hls.goodgame.ru/hls/157239.m3u8"
     ],
-    "image": "logos/21f038149702667d8c641928c3447e9f9ebc49d4bb21614312255c12722064d1.png"
+    "image": "logos/21f038149702667d8c641928c3447e9f9ebc49d4bb21614312255c12722064d1.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 168,
@@ -4136,7 +4200,9 @@
       "http://streaming-iptv.voka.tv/eyJvc19uYW1lIjoiV2luZG93cyIsInVzZXJfdWlkIjoiYW5vbnltb3VzXzBmZDgwYmY0LTMxMDctNDkyMy05ODQ5LTFmMTg5MzljMzc0NyIsInByb3RvY29sIjoiaGxzIiwiZHJtIjoic3BidHZjYXMiLCJzZXNzaW9uX2lkIjoiZmVkYWJmMjktNjhhNi00ZWJiLWExMTgtYmIyYTg0MzdkYmJjIiwiZG9tYWluX25hbWUiOiJzdHJlYW1pbmctaXB0di52b2thLnR2IiwiaXBfYWRkcmVzcyI6IjEyOC42OS4xNzguNjUiLCJleHBpcmF0aW9uX2RhdGUiOiIyMDIzLTA2LTI5VDE4OjUyOjM4WiIsInN0cmVhbV9uYW1lIjoiNTEwNCIsInN0cmVhbV9wYXRoIjoiL2lwX3Y1IiwiZGF0YWNlbnRlciI6ImludCIsInByb2plY3QiOiJ2b2thX3Byb2R1Y3Rpb24ifQ%3D%3D/MC0CFQCMtX_UUp_afQtGjfwiGyTPNO7HfQIUfI-CoyrEagVPxcMOk5I2Bfw2r1g%3D/ip_v5/5104.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/d23d62fc5a653c2bd7bb3668bfa29bb55d6b5eeba266414ca56adb27155a1326.png"
+    "image": "logos/d23d62fc5a653c2bd7bb3668bfa29bb55d6b5eeba266414ca56adb27155a1326.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 178,
@@ -4594,7 +4660,9 @@
     "verifiedUrls": [
       "https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8"
     ],
-    "image": "logos/f9307ccbb960ba6b205904c07b1a74775c0aa09cd1c2946d836e721d8f7ce969.png"
+    "image": "logos/f9307ccbb960ba6b205904c07b1a74775c0aa09cd1c2946d836e721d8f7ce969.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 202,
@@ -4727,7 +4795,9 @@
     "verifiedUrls": [
       "https://api.alpaca.t62a.com/hls/9110/stream0.m3u8"
     ],
-    "image": "logos/73be35d7a0f5ee39de93ef48b25aac8d106bab15343d560b8654dfc22c105956.png"
+    "image": "logos/73be35d7a0f5ee39de93ef48b25aac8d106bab15343d560b8654dfc22c105956.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 209,
@@ -4995,7 +5065,9 @@
       "http://92.100.39.32:2289/play/a05m/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/e19f4e89245c3e8c8349888083f1205e6dabb71b86a1b59ec0827226ef628e1a.png"
+    "image": "logos/e19f4e89245c3e8c8349888083f1205e6dabb71b86a1b59ec0827226ef628e1a.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 224,
@@ -5046,7 +5118,9 @@
     "verifiedUrls": [
       "https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8"
     ],
-    "image": "logos/039fd2d4a1f7faaea2a9afb22b2a3a681e85d2ab1f8f585cca59444c62b68354.png"
+    "image": "logos/039fd2d4a1f7faaea2a9afb22b2a3a681e85d2ab1f8f585cca59444c62b68354.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 227,
@@ -5125,7 +5199,9 @@
     "verifiedUrls": [
       "https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8"
     ],
-    "image": "logos/a8f7939e1f9da074290e48226cf15c4c5ea853bff60e41b03ed4c73f93f9e31b.png"
+    "image": "logos/a8f7939e1f9da074290e48226cf15c4c5ea853bff60e41b03ed4c73f93f9e31b.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 231,
@@ -5400,7 +5476,9 @@
       "http://45.159.74.22/NatGeoWild/tracks-v1a1/mono.m3u8",
       "http://178.217.72.66:8080/Nat_Geo_Wild/index.m3u8"
     ],
-    "verifiedUrls": []
+    "verifiedUrls": [],
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 245,
@@ -5476,7 +5554,9 @@
       "http://176.118.197.101/Nostalgiya/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/21d6becb602f6d8d609077327e68a41d69e754a883bc2f2ef99e619f890bb50e.png"
+    "image": "logos/21d6becb602f6d8d609077327e68a41d69e754a883bc2f2ef99e619f890bb50e.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 249,
@@ -6069,7 +6149,9 @@
     "verifiedUrls": [
       "https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8"
     ],
-    "image": "logos/d54cc5127935639da500c6a793cb6352e500dc711bc31defab3f86819ded246e.png"
+    "image": "logos/d54cc5127935639da500c6a793cb6352e500dc711bc31defab3f86819ded246e.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 280,
@@ -6376,7 +6458,9 @@
       "https://s70378.cdn.ngenix.net/rtvi/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/57332bfb637885460035e6cbc0ca5d0d22f247a22e7bae80846f2d029a2c2fbd.png"
+    "image": "logos/57332bfb637885460035e6cbc0ca5d0d22f247a22e7bae80846f2d029a2c2fbd.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 296,
@@ -6734,7 +6818,9 @@
       "https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8",
       "http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8"
     ],
-    "image": "logos/9d9f95df69c5f4a49b67651cb6b88aa153090fb58e1fdaab7ab88ca1ddb04c21.png"
+    "image": "logos/9d9f95df69c5f4a49b67651cb6b88aa153090fb58e1fdaab7ab88ca1ddb04c21.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 315,
@@ -7279,7 +7365,9 @@
       "https://livetv.mylifeisgood.ml/channels/96d9a62bc619079db307c8fd067a1ab9.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/4b1a434320c5066f393cf40ddd0cf8ea8ccfd015719ebbb4d74ce6abb331896f.png"
+    "image": "logos/4b1a434320c5066f393cf40ddd0cf8ea8ccfd015719ebbb4d74ce6abb331896f.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 340,
@@ -7315,7 +7403,9 @@
       "https://livetv.mylifeisgood.ml/channels/ccf149ef976cb08ffb31e2047772386a.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/09612a06393bef2a200b83736fa7d6c9a86ab0a0360be46d760d5538a99f54b2.png"
+    "image": "logos/09612a06393bef2a200b83736fa7d6c9a86ab0a0360be46d760d5538a99f54b2.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 342,
@@ -7613,7 +7703,9 @@
       "https://livetv.mylifeisgood.ml/channels/national_geographic.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/b4f55c5ac670135df077393d3e594912eb921baabdb572421f9ce63894363cbf.png"
+    "image": "logos/b4f55c5ac670135df077393d3e594912eb921baabdb572421f9ce63894363cbf.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 358,
@@ -7632,7 +7724,9 @@
       "http://77.235.1.19:8000/play/a058/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/4a41c80c45adc0811363d35ec4032fc80e845cb8789d4811b0efed74635b35b7.png"
+    "image": "logos/4a41c80c45adc0811363d35ec4032fc80e845cb8789d4811b0efed74635b35b7.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 359,
@@ -7655,7 +7749,9 @@
       "https://livetv.mylifeisgood.ml/channels/tiji.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/29596d8c18c197a6c6aa2ca6d519a48ae844166045883a0b96b98b62b6e743ad.png"
+    "image": "logos/29596d8c18c197a6c6aa2ca6d519a48ae844166045883a0b96b98b62b6e743ad.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 360,
@@ -7817,7 +7913,9 @@
       "http://92.100.39.32:2289/play/a05r/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/afa01f2083dec260e7baa867b0b068a3da88a59633d5931f58612093a78323e3.png"
+    "image": "logos/afa01f2083dec260e7baa867b0b068a3da88a59633d5931f58612093a78323e3.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 369,
@@ -7991,7 +8089,9 @@
       "https://mhd116.iptv2022.com/p/k3s_kI8sPTFe_nx4BhNmYQ,1688072418/streaming/univertv/324/1/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/64eaf1e5784f5cc3359641b5db32595426eff00f2269724a7182d92b1916bd7f.png"
+    "image": "logos/64eaf1e5784f5cc3359641b5db32595426eff00f2269724a7182d92b1916bd7f.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 378,
@@ -8415,7 +8515,9 @@
       "https://hls.goodgame.ru/hls/180805.m3u8",
       "https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8"
     ],
-    "image": "logos/eb57ba197450e4c315bf0d2a6754fb64b9df38c65d52e58dd5d14e121c085ca8.png"
+    "image": "logos/eb57ba197450e4c315bf0d2a6754fb64b9df38c65d52e58dd5d14e121c085ca8.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 401,
