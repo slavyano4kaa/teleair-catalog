@@ -8746,7 +8746,7 @@
     "rank": 3,
     "excluded": true,
     "antennaOnly": true,
-    "antennaPending": false,
+    "antennaPending": true,
     "transliteration": "cartoon network",
     "urls": [],
     "verifiedUrls": [],
