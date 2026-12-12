@@ -1704,7 +1704,7 @@
     "name": "Матч! Арена",
     "aliases": [],
     "category": "Спорт",
-    "cardColor": "#151820",
+    "cardColor": "#000000",
     "iptvId": "MatchArena.ru",
     "rank": 1052,
     "excluded": true,
@@ -1730,7 +1730,7 @@
     "name": "Матч! Игра",
     "aliases": [],
     "category": "Спорт",
-    "cardColor": "#151820",
+    "cardColor": "#000000",
     "iptvId": "MatchIgra.ru",
     "rank": 1053,
     "excluded": true,
@@ -1756,7 +1756,7 @@
     "name": "Матч! Футбол 1",
     "aliases": [],
     "category": "Спорт",
-    "cardColor": "#151820",
+    "cardColor": "#000000",
     "iptvId": "MatchFutbol1.ru",
     "rank": 1054,
     "excluded": true,
@@ -1775,14 +1775,15 @@
     ],
     "verifiedUrls": [],
     "antennaOnly": true,
-    "antennaPending": false
+    "antennaPending": false,
+    "image": "logos/c9559b5a43fec4f87fa872f3695948ae5876be2c767ed42d3db81dba6cf0192e.png"
   },
   {
     "number": 55,
     "name": "Матч! Футбол 2",
     "aliases": [],
     "category": "Спорт",
-    "cardColor": "#151820",
+    "cardColor": "#000000",
     "iptvId": "MatchFutbol2.ru",
     "rank": 1055,
     "excluded": true,
@@ -1801,14 +1802,15 @@
     ],
     "verifiedUrls": [],
     "antennaOnly": true,
-    "antennaPending": false
+    "antennaPending": false,
+    "image": "logos/dd12f9313c9782a233e0587a88a6bf6d3bb61e07c1f88685b9e07433a5268c2d.png"
   },
   {
     "number": 56,
     "name": "Матч! Футбол 3",
     "aliases": [],
     "category": "Спорт",
-    "cardColor": "#151820",
+    "cardColor": "#000000",
     "iptvId": "MatchFutbol3.ru",
     "playbackPrimary": "http://176.100.46.245:90/matchfootball3/index.m3u8",
     "rank": 1056,
@@ -1828,7 +1830,8 @@
     "verifiedUrls": [],
     "hdCandidates": [
       "http://176.100.46.245:90/matchfootball3/index.m3u8"
-    ]
+    ],
+    "image": "logos/e7567e9f6a8d156402e2be61f2a2338a4ec4db65b618b28183090d56ea365d66.png"
   },
   {
     "number": 57,
@@ -4996,7 +4999,7 @@
       "Match! Premier"
     ],
     "category": "Спорт",
-    "cardColor": "#222b3a",
+    "cardColor": "#000000",
     "iptvId": "MatchPremier.ru",
     "rank": 1220,
     "excluded": true,
