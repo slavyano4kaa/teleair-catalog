@@ -1693,7 +1693,9 @@
       "http://92.100.39.32:2289/play/a07b/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/a70a7c8dead1f502ec2c48d487c7e6595ee50f807e5eca21ca7fb1190585f7b8.png"
+    "image": "logos/a70a7c8dead1f502ec2c48d487c7e6595ee50f807e5eca21ca7fb1190585f7b8.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 53,
@@ -1717,7 +1719,9 @@
       "http://92.100.39.32:2289/play/a07d/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/ee481673e600371a14281e4f946bf84ea3220955e10bffb90c438118f04dd925.png"
+    "image": "logos/ee481673e600371a14281e4f946bf84ea3220955e10bffb90c438118f04dd925.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 54,
@@ -1741,7 +1745,9 @@
       "https://est1.varcdn.top/m1/tracks-v1a1/mono.m3u8",
       "http://92.100.39.32:2289/play/a07f/index.m3u8"
     ],
-    "verifiedUrls": []
+    "verifiedUrls": [],
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 55,
@@ -1765,7 +1771,9 @@
       "https://est1.varcdn.top/m2/tracks-v1a1/mono.m3u8",
       "http://92.100.39.32:2289/play/a07g/index.m3u8"
     ],
-    "verifiedUrls": []
+    "verifiedUrls": [],
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 56,
@@ -4930,7 +4938,9 @@
     "verifiedUrls": [
       "http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8"
     ],
-    "image": "logos/cc38d779c0afc3bb98c20f2ca1af90b50ab148871e86c27a557c17e5d09db2b8.png"
+    "image": "logos/cc38d779c0afc3bb98c20f2ca1af90b50ab148871e86c27a557c17e5d09db2b8.png",
+    "antennaOnly": true,
+    "antennaPending": false
   },
   {
     "number": 221,
