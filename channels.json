@@ -10,6 +10,8 @@
     "multiplex": true,
     "excluded": false,
     "checked": true,
+    "transliteration": "pervyy kanal",
+    "englishName": "Channel One",
     "urls": [
       "https://mhd116.iptv2022.com/p/hpqJGk01q0PS84c1rb9P6Q,1688072406/streaming/1kanalott/324/1/index.m3u8",
       "https://mhd116.iptv2022.com/p/15S9jcYJukfp5E4Vn22yQQ,1688072407/streaming/1kanalplus6/324/1/index.m3u8",
@@ -56,6 +58,7 @@
     "multiplex": true,
     "excluded": false,
     "checked": true,
+    "transliteration": "rossiya 1",
     "urls": [
       "http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8",
       "https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8",
@@ -124,6 +127,7 @@
     "multiplex": true,
     "excluded": false,
     "checked": true,
+    "transliteration": "sts",
     "urls": [
       "https://mhd116.iptv2022.com/p/FrhzpjeGhAAvpggIq8xpEw,1688072406/streaming/stsott/324/1/index.m3u8",
       "https://mhd116.iptv2022.com/p/Am8zffz6xpyBcWi3acJSnA,1688072408/streaming/stsplus2/324/1/index.m3u8",
@@ -172,6 +176,7 @@
     "multiplex": true,
     "excluded": false,
     "checked": true,
+    "transliteration": "ntv",
     "urls": [
       "https://cdn-dvr.ntv.ru/ntv0_hd/index.m3u8",
       "https://cdn.ntv.ru/ntv0/playlist.m3u8",
@@ -241,6 +246,8 @@
     "multiplex": true,
     "excluded": false,
     "checked": true,
+    "transliteration": "pyatyy kanal",
+    "englishName": "Channel Five",
     "urls": [
       "https://mhd116.iptv2022.com/p/ZOfKpvo2OVkGWrd9_Dgx4g,1688072407/streaming/5kanalott/324/1/index.m3u8",
       "https://mhd116.iptv2022.com/p/cN7YeuMYUgLlG8LSRZ6xKQ,1688072408/streaming/5kanalplus2/324/1/index.m3u8",
@@ -282,6 +289,7 @@
     "multiplex": true,
     "excluded": false,
     "checked": true,
+    "transliteration": "ren tv",
     "urls": [
       "https://mhd116.iptv2022.com/p/aEu5s8h3mSY45Hpmn69s2w,1688072406/streaming/rentvott/324/1/index.m3u8",
       "https://mhd116.iptv2022.com/p/RH-ZCZdHD_QWG3njilD-vg,1688072408/streaming/rentvplus2/324/1/index.m3u8",
@@ -325,6 +333,7 @@
     "multiplex": true,
     "excluded": false,
     "checked": false,
+    "transliteration": "tnt",
     "urls": [
       "https://mhd116.iptv2022.com/p/BDVi_0mg6tWpHJNU1sOCXw,1688072407/streaming/tntott/324/1/index.m3u8",
       "https://mhd116.iptv2022.com/p/z7m3KVaD1vTl2bcsw1xQ8g,1688072410/streaming/tntplus2/324/1/index.m3u8",
@@ -372,6 +381,7 @@
     "multiplex": true,
     "excluded": false,
     "checked": false,
+    "transliteration": "tv-3",
     "urls": [
       "https://mhd116.iptv2022.com/p/IxEIoWnG-f4n-6Xr9JIrSQ,1688072406/streaming/tv3ott/324/1/index.m3u8",
       "https://mhd116.iptv2022.com/p/F7Ky7fircT-xsiO3oB0xvg,1688072409/streaming/tv3plus2/324/1/index.m3u8",
@@ -414,6 +424,7 @@
     "multiplex": true,
     "excluded": false,
     "checked": false,
+    "transliteration": "domashniy",
     "urls": [
       "https://mhd116.iptv2022.com/p/sMeQ0HWvMk5LjpeUKgBVRw,1688072407/streaming/domashiyott/324/1/index.m3u8",
       "https://mhd116.iptv2022.com/p/KPlmkwH0mG5wwo9co4TfMg,1688072408/streaming/homeplus2/324/1/index.m3u8",
@@ -453,6 +464,8 @@
     "multiplex": true,
     "excluded": false,
     "checked": true,
+    "transliteration": "tv tsentr",
+    "englishName": "TV Center",
     "urls": [
       "https://mhd116.iptv2022.com/p/OVi2uNX65wbpbxjNPrtOOw,1688072409/streaming/tvcplus2/324/1/index.m3u8",
       "https://mhd116.iptv2022.com/p/A-aleqQ2ylAIC4ea_C27Cg,1688072409/streaming/tvcplus4/324/1/index.m3u8",
@@ -487,6 +500,8 @@
     "multiplex": true,
     "excluded": false,
     "checked": true,
+    "transliteration": "zvezda",
+    "englishName": "Star",
     "urls": [
       "https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8",
       "https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8",
@@ -531,6 +546,7 @@
     "multiplex": true,
     "excluded": false,
     "checked": true,
+    "transliteration": "mir",
     "urls": [
       "http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8",
       "https://mhd116.iptv2022.com/p/9QIh1IrIkd4bvLVD5r6bRQ,1688072407/streaming/mirott/324/1/index.m3u8",
@@ -578,6 +594,7 @@
     "multiplex": true,
     "excluded": false,
     "checked": false,
+    "transliteration": "pyatnitsa!",
     "urls": [
       "https://mhd116.iptv2022.com/p/b1IP5ZjFPKq9NSXsJoBQsA,1688072407/streaming/pyatnicaott/324/1/index.m3u8",
       "https://mhd116.iptv2022.com/p/TyJ04CAV6PK5vECXb-R-tQ,1688072409/streaming/fridayplus2/324/1/index.m3u8",
@@ -622,6 +639,7 @@
     "multiplex": true,
     "excluded": false,
     "checked": true,
+    "transliteration": "muz-tv",
     "urls": [
       "http://185.121.1.163:8083/MUZTV/index.m3u8",
       "http://31.148.5.241/kanal_20/index.m3u8",
@@ -650,6 +668,7 @@
     "rank": 16,
     "excluded": false,
     "checked": true,
+    "transliteration": "yu",
     "urls": [
       "https://mhd116.iptv2022.com/p/tUZki6aXrr8AFdd_ERscNA,1688072416/streaming/channelu/324/1/index.m3u8",
       "http://178.134.1.158:8081/U/index.m3u8",
@@ -683,6 +702,7 @@
     "multiplex": true,
     "excluded": false,
     "checked": true,
+    "transliteration": "rossiya 24",
     "urls": [
       "https://live.smotrim.ru/vgtrk/0/russia24-hd/index.m3u8",
       "https://mhd116.iptv2022.com/p/6gqPowh5F5bJyK5SWE2BYg,1688072421/streaming/rossia24nn/324/1/index.m3u8",
@@ -733,6 +753,7 @@
     "rank": 19,
     "excluded": false,
     "checked": true,
+    "transliteration": "rbk",
     "urls": [
       "http://online-video.rbc.ru/online2/rbctv.m3u8",
       "https://mhd116.iptv2022.com/p/fZhjuNwU3yocbysYuyxJVQ,1688072421/streaming/rbk/324/1/index.m3u8",
@@ -766,6 +787,7 @@
     "rank": 20,
     "excluded": false,
     "checked": true,
+    "transliteration": "moskva 24",
     "urls": [
       "https://mhd116.iptv2022.com/p/WLSORBoXWkNzcOwrnsP_FQ,1688072425/streaming/moscow24/324/1/index.m3u8",
       "https://stream.smotrim.ru/hls2/givc9/playlist_4.m3u8",
@@ -796,6 +818,7 @@
     "multiplex": true,
     "excluded": false,
     "checked": false,
+    "transliteration": "otr",
     "urls": [
       "https://mhd116.iptv2022.com/p/iT-3o7r8AlSDjFd4fcwoDQ,1688072407/streaming/otr/324/1/index.m3u8",
       "https://mhd116.iptv2022.com/p/PxR6ZiXa8z3aJuF6GAEuQg,1688072409/streaming/otrplus2/324/1/index.m3u8",
@@ -829,6 +852,7 @@
     "rank": 24,
     "excluded": false,
     "checked": true,
+    "transliteration": "rtr-planeta",
     "urls": [
       "https://streaming.televizor-24-tochka.ru/live/211.m3u8"
     ],
@@ -845,6 +869,7 @@
     "rank": 1021,
     "excluded": false,
     "checked": false,
+    "transliteration": "tv-21",
     "urls": [
       "http://178.134.1.158:8081/TVXXI/index.m3u8",
       "https://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R01_TV21PLUS/variant.m3u8"
@@ -862,6 +887,7 @@
     "rank": 1022,
     "excluded": false,
     "checked": true,
+    "transliteration": "kino tv",
     "urls": [
       "http://185.121.1.163:8083/KinoTV/index.m3u8",
       "http://vod.tuva.ru/kinotv/tracks-v1a1/mono.m3u8",
@@ -892,6 +918,7 @@
     "rank": 1023,
     "excluded": false,
     "checked": false,
+    "transliteration": "russkiy roman",
     "urls": [
       "https://vod.tuva.ru/rusroman/index.m3u8",
       "http://31.148.48.15/Russkiy_Roman_HD/index.m3u8",
@@ -912,6 +939,7 @@
     "rank": 1024,
     "excluded": false,
     "checked": false,
+    "transliteration": "russkiy detektiv",
     "urls": [
       "http://31.148.48.15/Russkiy_Detektiv/index.m3u8",
       "http://77.235.1.19:8000/play/a08f/index.m3u8",
@@ -931,6 +959,7 @@
     "rank": 30,
     "excluded": false,
     "checked": true,
+    "transliteration": "dom kino",
     "urls": [
       "http://185.121.1.163:8083/DomKino/index.m3u8",
       "http://192.162.64.99:5100/play/a01y/index.m3u8",
@@ -955,6 +984,7 @@
     "rank": 1026,
     "excluded": false,
     "checked": true,
+    "transliteration": "indiyskoe kino",
     "urls": [
       "http://188.113.190.12/329/index.m3u8",
       "http://185.121.1.163:8083/IndiyskoeKino/index.m3u8",
@@ -979,6 +1009,7 @@
     "rank": 1027,
     "excluded": false,
     "checked": false,
+    "transliteration": "kinoseriya",
     "urls": [
       "https://mhd116.iptv2022.com/p/ZqHxEcRiSFbijxSzt2yN4A,1688072412/streaming/kinoseria/324/1/index.m3u8",
       "http://192.162.64.99:5200/play/a02p/index.m3u8",
@@ -999,6 +1030,7 @@
     "rank": 1028,
     "excluded": false,
     "checked": true,
+    "transliteration": "nashe novoe kino",
     "urls": [
       "http://185.121.1.163:8083/NasheNovoeKino/index.m3u8",
       "http://87.246.54.249:8085/NasheKino/index.m3u8",
@@ -1021,6 +1053,7 @@
     "rank": 31,
     "excluded": false,
     "checked": true,
+    "transliteration": "viju tv1000",
     "urls": [
       "http://185.121.1.163:8083/TV1000/index.m3u8",
       "http://178.134.1.158:8081/tv1000/index.m3u8",
@@ -1041,6 +1074,7 @@
     "rank": 32,
     "excluded": false,
     "checked": true,
+    "transliteration": "viju tv1000 russkoe",
     "urls": [
       "http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8",
       "http://85.117.61.97:8000/play/a00x/index.m3u8",
@@ -1061,6 +1095,7 @@
     "rank": 34,
     "excluded": false,
     "checked": true,
+    "transliteration": "subbota!",
     "urls": [
       "https://mhd116.iptv2022.com/p/uBbf4H0viGHGPWjz0Z0yWw,1688072407/streaming/superott/324/1/index.m3u8",
       "http://217.114.191.150/Subbota/index.m3u8",
@@ -1088,6 +1123,7 @@
     "rank": 1032,
     "excluded": false,
     "checked": false,
+    "transliteration": "che!",
     "urls": [
       "https://mhd116.iptv2022.com/p/lLnH7ujG2Ck0kfjY-cbHZQ,1688072410/streaming/cheplus2/324/1/index.m3u8",
       "https://mhd116.iptv2022.com/p/AoNdZ685uCF_LOypB9xY8Q,1688072410/streaming/cheplus4/324/1/index.m3u8",
@@ -1123,6 +1159,7 @@
     "rank": 2,
     "excluded": false,
     "checked": true,
+    "transliteration": "2×2",
     "urls": [
       "http://185.23.80.23:8080/2x2/index.m3u8",
       "https://mhd116.iptv2022.com/p/tmLFuqwrZrE6ndof4TVWng,1688072410/streaming/2x2plus2/324/1/index.m3u8",
@@ -1146,6 +1183,7 @@
     "rank": 1034,
     "excluded": false,
     "checked": false,
+    "transliteration": "sarafan",
     "urls": [
       "http://31.148.48.15/Sarafan/index.m3u8",
       "http://138.201.67.145:8081/sarafan/index.m3u8",
@@ -1164,6 +1202,7 @@
     "rank": 1035,
     "excluded": false,
     "checked": false,
+    "transliteration": "tnt4",
     "urls": [
       "https://mhd116.iptv2022.com/p/lsjWX04rRnvqftlUqEW6ZQ,1688072410/streaming/tnt4plus2/324/1/index.m3u8",
       "https://mhd116.iptv2022.com/p/dDUB6I5kNKRLv2B71FCpLw,1688072410/streaming/tnt4plus4/324/1/index.m3u8",
@@ -1197,6 +1236,7 @@
     "rank": 1036,
     "excluded": false,
     "checked": false,
+    "transliteration": "kvn tv",
     "urls": [
       "http://178.124.179.122:8080/KVN-TV/index.m3u8",
       "http://45.159.74.22/Bober/mono.m3u8",
@@ -1218,6 +1258,7 @@
     "rank": 1037,
     "excluded": false,
     "checked": false,
+    "transliteration": "zhara",
     "urls": [
       "https://mhd116.iptv2022.com/p/j6eByCUdyLHRXAnYFRwQhA,1688072422/streaming/myhouse/324/1/index.m3u8",
       "http://77.235.1.19:8000/play/a025/index.m3u8",
@@ -1239,6 +1280,7 @@
     "multiplex": true,
     "excluded": false,
     "checked": true,
+    "transliteration": "karusel",
     "urls": [
       "https://mhd116.iptv2022.com/p/2nkHIEDEHUrfFZkd4qm7FQ,1688072414/streaming/karusel/324/1/index.m3u8",
       "http://185.37.150.46/Karusel/index.m3u8",
@@ -1277,6 +1319,7 @@
     "rank": 1039,
     "excluded": false,
     "checked": false,
+    "transliteration": "mult",
     "urls": [
       "http://31.148.48.15/Mult_HD/index.m3u8",
       "http://flussonic.linkintel.ru/Mult/index.m3u8",
@@ -1303,6 +1346,7 @@
     "rank": 1040,
     "excluded": false,
     "checked": false,
+    "transliteration": "detskiy mir",
     "urls": [
       "https://mhd116.iptv2022.com/p/CSbK4NW5A1f5qEyWIj3WKQ,1688072414/streaming/detmir/324/1/index.m3u8",
       "http://195.26.83.96:7007/play/14/index.m3u8",
@@ -1322,6 +1366,7 @@
     "rank": 1041,
     "excluded": false,
     "checked": false,
+    "transliteration": "unikum",
     "urls": [
       "https://mhd116.iptv2022.com/p/_uxwkF7_xPv-pkaz99KYXQ,1688072414/streaming/detskiy/324/1/index.m3u8",
       "http://31.148.48.15/Detskiy/index.m3u8",
@@ -1343,6 +1388,7 @@
     "rank": 1042,
     "excluded": false,
     "checked": false,
+    "transliteration": "ryzhiy",
     "urls": [
       "https://mhd116.iptv2022.com/p/EWnYBllEaXbC-iYPeJpgVA,1688072414/streaming/ginger-surd/324/1/index.m3u8",
       "http://31.148.48.15/Rizhiy/index.m3u8",
@@ -1362,6 +1408,7 @@
     "rank": 1043,
     "excluded": false,
     "checked": false,
+    "transliteration": "gulli girl",
     "urls": [
       "http://flussonic.linkintel.ru/gulli_girl/index.m3u8",
       "https://live-3.otcnet.ru/GulliGirl/index.m3u8",
@@ -1385,6 +1432,8 @@
     "multiplex": true,
     "excluded": false,
     "checked": true,
+    "transliteration": "kultura",
+    "englishName": "Culture",
     "urls": [
       "https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8",
       "https://mhd116.iptv2022.com/p/MBZoqb1qmyMyJsaRdtl7-A,1688072407/streaming/rossiak/324/1/index.m3u8",
@@ -1426,6 +1475,7 @@
     "rank": 1045,
     "excluded": false,
     "checked": false,
+    "transliteration": "discovery channel",
     "urls": [
       "http://88.216.83.245/discovery/index.m3u8",
       "https://sc.id-tv.kz:443/Disc_chHD_34_35.m3u8",
@@ -1444,6 +1494,7 @@
     "rank": 1046,
     "excluded": false,
     "checked": false,
+    "transliteration": "national geographic",
     "urls": [
       "http://158.160.149.81:8080/43/index.m3u8",
       "http://178.217.72.66:8080/National_Geographic/index.m3u8",
@@ -1462,6 +1513,7 @@
     "rank": 1047,
     "excluded": false,
     "checked": false,
+    "transliteration": "animal planet",
     "urls": [
       "http://178.217.72.66:8080/Animal_Planet_HD/index.m3u8",
       "http://45.159.74.22/AnimalPlanet/mono.m3u8",
@@ -1480,6 +1532,7 @@
     "rank": 1048,
     "excluded": false,
     "checked": false,
+    "transliteration": "history",
     "urls": [
       "http://45.159.74.22/Channel_123/mono.m3u8",
       "http://88.216.83.245/history/index.m3u8",
@@ -1498,6 +1551,7 @@
     "rank": 1049,
     "excluded": false,
     "checked": false,
+    "transliteration": "moya planeta",
     "urls": [
       "http://31.148.48.15/Moya_Planeta_HD/index.m3u8",
       "http://tv.streams.baikal-telecom.net:8080/MoyaPlanetaHD/index.m3u8",
@@ -1523,6 +1577,7 @@
     "rank": 1050,
     "excluded": false,
     "checked": false,
+    "transliteration": "nauka",
     "urls": [
       "http://vod.tuva.ru/nauka2/index.m3u8",
       "https://vod.tuva.ru/nauka2/index.m3u8",
@@ -1544,6 +1599,7 @@
     "multiplex": true,
     "excluded": false,
     "checked": true,
+    "transliteration": "match tv",
     "urls": [
       "https://mhd116.iptv2022.com/p/9AG7VzEqsoXjJI2vKSYszA,1688072420/streaming/matchhd/324/1/index.m3u8",
       "https://mhd116.iptv2022.com/p/-cwuIkLfoRfcu1EdiediEA,1688072420/streaming/matchott/324/1/index.m3u8",
@@ -1581,6 +1637,7 @@
     "rank": 1052,
     "excluded": false,
     "checked": false,
+    "transliteration": "match! arena",
     "urls": [
       "https://mhd116.iptv2022.com/p/6el-2v-Gxb3Tu8iHkXdtKw,1688072420/streaming/match_arena/324/1/index.m3u8",
       "https://federaltv-migra.cdnvideo.ru/marena/tracks-v1a1/mono.m3u8",
@@ -1604,6 +1661,7 @@
     "rank": 1053,
     "excluded": false,
     "checked": false,
+    "transliteration": "match! igra",
     "urls": [
       "https://mhd116.iptv2022.com/p/vqzcHE3mSsdYprO6tCBHIw,1688072420/streaming/match_igra/324/1/index.m3u8",
       "https://federaltv-migra.cdnvideo.ru/migra/tracks-v1a1/mono.m3u8",
@@ -1626,6 +1684,7 @@
     "rank": 1054,
     "excluded": false,
     "checked": false,
+    "transliteration": "match! futbol 1",
     "urls": [
       "https://mhd116.iptv2022.com/p/rHCSDRaUVfq03Jd0DlZV0Q,1688072420/streaming/footbal1hd/324/1/index.m3u8",
       "https://federaltv-migra.cdnvideo.ru/football1/tracks-v1a1/mono.m3u8",
@@ -1648,6 +1707,7 @@
     "rank": 1055,
     "excluded": false,
     "checked": false,
+    "transliteration": "match! futbol 2",
     "urls": [
       "https://mhd116.iptv2022.com/p/4JA3wXy6iC4qu0APn92L6Q,1688072420/streaming/footbal2hd/324/1/index.m3u8",
       "https://federaltv-migra.cdnvideo.ru/football2/tracks-v1a1/mono.m3u8",
@@ -1670,6 +1730,7 @@
     "rank": 1056,
     "excluded": false,
     "checked": false,
+    "transliteration": "match! futbol 3",
     "urls": [
       "https://mhd116.iptv2022.com/p/mmA0Kfd3AAp6K9KCjC1neg,1688072420/streaming/footbal3hd/324/1/index.m3u8",
       "https://federaltv-migra.cdnvideo.ru/football3/tracks-v1a1/mono.m3u8",
@@ -1692,6 +1753,7 @@
     "rank": 1057,
     "excluded": false,
     "checked": false,
+    "transliteration": "kkhl",
     "urls": [
       "http://31.148.48.15/KHL_TV/index.m3u8",
       "http://176.118.197.101/KHL/index.m3u8"
@@ -1708,6 +1770,7 @@
     "rank": 1058,
     "excluded": false,
     "checked": false,
+    "transliteration": "futbolnyy",
     "urls": [],
     "verifiedUrls": []
   },
@@ -1721,6 +1784,7 @@
     "rank": 1059,
     "excluded": false,
     "checked": false,
+    "transliteration": "boks tv",
     "urls": [
       "https://mhd116.iptv2022.com/p/s6XJAmDaWW_RHpKCTxmYrw,1688072421/streaming/bokstv/324/1/index.m3u8",
       "http://31.148.48.15/Boks_TV/index.m3u8",
@@ -1742,6 +1806,7 @@
     "rank": 1060,
     "excluded": false,
     "checked": false,
+    "transliteration": "muz-tv hd",
     "urls": [
       "https://mhd116.iptv2022.com/p/cHfUfbv6-VPjlMSUntQc8Q,1688072411/streaming/muztvplus2/324/1/index.m3u8",
       "https://mhd116.iptv2022.com/p/mzktJy6TrYRTB9fZBh38Dw,1688072411/streaming/muztvplus4/324/1/index.m3u8",
@@ -1779,6 +1844,7 @@
     "rank": 27,
     "excluded": false,
     "checked": true,
+    "transliteration": "ru.tv",
     "urls": [
       "http://185.121.1.163:8083/RuTV/index.m3u8",
       "https://mhd116.iptv2022.com/p/_ttXVKGtNhv5Ge5XFHwaJg,1688072422/streaming/rutvnn/324/1/index.m3u8",
@@ -1807,6 +1873,7 @@
     "rank": 28,
     "excluded": false,
     "checked": true,
+    "transliteration": "fon music",
     "urls": [
       "https://mhd116.iptv2022.com/p/MNcUhrHPV2NGadFPN5KIIw,1688072422/streaming/tntmusic/324/1/index.m3u8",
       "http://185.121.1.163:8083/THTMusic/index.m3u8",
@@ -1837,6 +1904,7 @@
     "rank": 1063,
     "excluded": false,
     "checked": true,
+    "transliteration": "bridge tv",
     "urls": [
       "https://mhd116.iptv2022.com/p/bI0sNylhj4iSYXYsbTZmVA,1688072422/streaming/bridgetv/324/1/index.m3u8",
       "http://178.134.1.158:8081/BRIDGE/index.m3u8",
@@ -1862,6 +1930,7 @@
     "rank": 1064,
     "excluded": false,
     "checked": false,
+    "transliteration": "europa plus tv",
     "urls": [
       "https://mhd116.iptv2022.com/p/hDkUIWZVl1SNG66DMglrxw,1688072422/streaming/evropaplus/324/1/index.m3u8",
       "http://31.148.48.15/Europa_Plus_HD/index.m3u8",
@@ -1880,6 +1949,7 @@
     "rank": 1065,
     "excluded": false,
     "checked": false,
+    "transliteration": "zhara tv",
     "urls": [],
     "verifiedUrls": []
   },
@@ -1892,6 +1962,7 @@
     "rank": 1066,
     "excluded": true,
     "checked": false,
+    "transliteration": "rossiya 1 — regionalnyy",
     "urls": [],
     "verifiedUrls": []
   },
@@ -1905,6 +1976,7 @@
     "rank": 1067,
     "excluded": true,
     "checked": false,
+    "transliteration": "pervyy regionalnyy",
     "urls": [
       "https://streaming.televizor-24-tochka.ru/live/27.m3u8"
     ],
@@ -1921,6 +1993,7 @@
     "rank": 33,
     "excluded": false,
     "checked": true,
+    "transliteration": "360",
     "urls": [
       "https://mhd116.iptv2022.com/p/kXq-VZComTwIGV3jk8y2rg,1688072419/streaming/360sd/324/1/index.m3u8",
       "https://streaming.thestream.cyou/live/7000.m3u8",
@@ -1947,6 +2020,7 @@
     "rank": 1069,
     "excluded": true,
     "checked": false,
+    "transliteration": "efir",
     "urls": [
       "https://mhd116.iptv2022.com/p/GB1huOM-NbQY8Fb3BsFf5w,1688072428/streaming/efir/324/1/index.m3u8",
       "https://rt-vlg-kzn-htlive.cdn.ngenix.net/hls/CH_R01_EFIR/variant.m3u8"
@@ -1962,6 +2036,7 @@
     "rank": 1070,
     "excluded": true,
     "checked": false,
+    "transliteration": "obshchestvennoe televidenie regiona",
     "urls": [],
     "verifiedUrls": []
   },
@@ -1975,6 +2050,7 @@
     "rank": 1071,
     "excluded": false,
     "checked": false,
+    "transliteration": "1hd music television",
     "urls": [
       "http://176.118.197.101/1HD/index.m3u8"
     ],
@@ -1991,6 +2067,7 @@
     "rank": 1072,
     "excluded": true,
     "checked": false,
+    "transliteration": "3abn russia",
     "urls": [
       "https://hls.tv.3angels.ru/stream.m3u8"
     ],
@@ -2007,6 +2084,7 @@
     "rank": 1073,
     "excluded": false,
     "checked": false,
+    "transliteration": "5 minut tishiny",
     "urls": [
       "https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8"
     ],
@@ -2023,6 +2101,7 @@
     "rank": 1074,
     "excluded": false,
     "checked": false,
+    "transliteration": "15+ music",
     "urls": [
       "https://live.15plusmg.ru/memfs/ce3366b1-bf25-4e24-96bb-1adf0d44bd3d.m3u8"
     ],
@@ -2039,6 +2118,7 @@
     "rank": 1075,
     "excluded": true,
     "checked": true,
+    "transliteration": "86",
     "urls": [
       "https://sitv.ru/hls/s86.m3u8"
     ],
@@ -2057,6 +2137,7 @@
     "rank": 1076,
     "excluded": true,
     "checked": true,
+    "transliteration": "360° news",
     "urls": [
       "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8"
     ],
@@ -2075,6 +2156,7 @@
     "rank": 1077,
     "excluded": false,
     "checked": false,
+    "transliteration": "365 days tv",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/dce6f6538d5eb422de6a2076ad6662f77ca0a428023d36a7da6b1ad9b11f3997.png"
@@ -2091,6 +2173,7 @@
     "rank": 1078,
     "excluded": false,
     "checked": true,
+    "transliteration": ".red hd",
     "urls": [
       "http://178.134.1.158:8081/red/index.m3u8",
       "https://mhd116.iptv2022.com/p/dD4Ch4HCpq7vDdEBpOkXLg,1688072412/streaming/red/324/1/index.m3u8",
@@ -2115,6 +2198,7 @@
     "rank": 1079,
     "excluded": false,
     "checked": false,
+    "transliteration": ".sci-fi",
     "urls": [
       "https://mhd116.iptv2022.com/p/wH1euxlQqerYFj_HdUu8zA,1688072412/streaming/sci-fi/324/1/index.m3u8",
       "http://31.148.48.15/SONY_SCI_FI/index.m3u8",
@@ -2136,6 +2220,7 @@
     "rank": 1080,
     "excluded": false,
     "checked": false,
+    "transliteration": "a1",
     "urls": [
       "http://58.147.140.106:8000/play/a0ji/index.m3u8"
     ],
@@ -2152,6 +2237,7 @@
     "rank": 1081,
     "excluded": false,
     "checked": false,
+    "transliteration": "a2",
     "urls": [
       "http://58.147.140.106:8000/play/a0jj/index.m3u8",
       "http://192.162.64.99:5200/play/a027/index.m3u8"
@@ -2169,6 +2255,7 @@
     "rank": 1082,
     "excluded": true,
     "checked": false,
+    "transliteration": "afontovo",
     "urls": [
       "https://stream.afontovo.ru/hd.m3u8"
     ],
@@ -2185,6 +2272,7 @@
     "rank": 1083,
     "excluded": true,
     "checked": true,
+    "transliteration": "aist tv",
     "urls": [
       "http://194.143.148.28:8080/Aist/index.m3u8",
       "http://live2-aisttv.cdnvideo.ru/aisttv2/aisttv.sdp/playlist.m3u8"
@@ -2205,6 +2293,7 @@
     "rank": 1084,
     "excluded": false,
     "checked": false,
+    "transliteration": "alpha cinema",
     "urls": [
       "https://live.15plusmg.ru/memfs/b389173a-df4e-4171-8904-e249893e71eb.m3u8"
     ],
@@ -2221,6 +2310,7 @@
     "rank": 1085,
     "excluded": false,
     "checked": false,
+    "transliteration": "amedia hit",
     "urls": [
       "http://okkotv-live.cdnvideo.ru/channel/Amedia_Hit_HD/1080p.m3u8",
       "http://31.148.48.15/Amedia_HIT_HD/index.m3u8",
@@ -2244,6 +2334,7 @@
     "rank": 1086,
     "excluded": false,
     "checked": false,
+    "transliteration": "amedia premium",
     "urls": [
       "http://31.148.48.15/Amedia_Premium_HD/index.m3u8",
       "http://195.18.23.20:8000/play/3/index.m3u8",
@@ -2263,6 +2354,7 @@
     "rank": 1087,
     "excluded": true,
     "checked": true,
+    "transliteration": "angel tv russian",
     "urls": [
       "https://janya-digimix.akamaized.net/vglive-sk-955415/russia/ngrp:angelrussia_all/playlist.m3u8"
     ],
@@ -2281,6 +2373,7 @@
     "rank": 1088,
     "excluded": false,
     "checked": false,
+    "transliteration": "ani",
     "urls": [
       "http://46.32.176.50/anitv/index.m3u8",
       "http://flussonic.linkintel.ru/Ani/index.m3u8",
@@ -2302,6 +2395,7 @@
     "rank": 1089,
     "excluded": true,
     "checked": true,
+    "transliteration": "aris 24",
     "urls": [
       "http://serv25.vintera.tv:8081/test/aris/playlist.m3u8"
     ],
@@ -2320,6 +2414,7 @@
     "rank": 1090,
     "excluded": true,
     "checked": true,
+    "transliteration": "arkhyz 24",
     "urls": [
       "https://live.mediacdn.ru/sr1/arhis24/playlist.m3u8",
       "https://live.mediacdn.ru/sr1/arhis24/playlist_hdhigh.m3u8"
@@ -2340,6 +2435,7 @@
     "rank": 1091,
     "excluded": true,
     "checked": true,
+    "transliteration": "arktika 24",
     "urls": [
       "https://live-gtrk.smotrim.ru/vgtrk/arhangelsk/arktika24-hd/index.m3u8"
     ],
@@ -2358,6 +2454,7 @@
     "rank": 1092,
     "excluded": true,
     "checked": true,
+    "transliteration": "art",
     "urls": [
       "http://89.104.114.24:8080/art/index.m3u8",
       "http://185.23.80.23:8080/ART/index.m3u8"
@@ -2378,6 +2475,7 @@
     "rank": 1093,
     "excluded": true,
     "checked": false,
+    "transliteration": "astrahan 24",
     "urls": [
       "https://streaming.astrakhan.ru/astrakhan24/playlist.m3u8"
     ],
@@ -2394,6 +2492,7 @@
     "rank": 1094,
     "excluded": true,
     "checked": false,
+    "transliteration": "astrahan.ru sport",
     "urls": [
       "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8"
     ],
@@ -2410,6 +2509,7 @@
     "rank": 1095,
     "excluded": true,
     "checked": true,
+    "transliteration": "astrahan.ru tv",
     "urls": [
       "https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8"
     ],
@@ -2428,6 +2528,7 @@
     "rank": 1096,
     "excluded": false,
     "checked": false,
+    "transliteration": "auto plus",
     "urls": [
       "http://31.148.48.15/Avto_Plus/index.m3u8"
     ],
@@ -2446,6 +2547,7 @@
     "rank": 1097,
     "excluded": false,
     "checked": true,
+    "transliteration": "avto 24",
     "urls": [
       "http://185.121.1.163:8083/Avto24/index.m3u8"
     ],
@@ -2464,6 +2566,7 @@
     "rank": 1098,
     "excluded": false,
     "checked": true,
+    "transliteration": "baby time",
     "urls": [
       "http://178.134.1.158:8081/babytime/index.m3u8",
       "http://158.160.149.81/8185/index.m3u8",
@@ -2486,6 +2589,7 @@
     "rank": 1099,
     "excluded": false,
     "checked": false,
+    "transliteration": "balabol",
     "urls": [
       "https://cdn-dvr.ntv.ru/Balabol/index.m3u8"
     ],
@@ -2502,6 +2606,7 @@
     "rank": 1100,
     "excluded": true,
     "checked": true,
+    "transliteration": "bashkortostan 24",
     "urls": [
       "https://live-gtrk.smotrim.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8",
       "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/ufa/bashkortostan24-hd/index.m3u8",
@@ -2522,6 +2627,7 @@
     "rank": 1101,
     "excluded": true,
     "checked": true,
+    "transliteration": "belgorod 24",
     "urls": [
       "https://belnovosti.cdn.easyhoster.ru:8443/stream.m3u8",
       "http://belnovosti.cdn.easyhoster.ru:8080/stream.m3u8"
@@ -2544,6 +2650,7 @@
     "rank": 1102,
     "excluded": false,
     "checked": true,
+    "transliteration": "bolshaya aziya",
     "urls": [
       "http://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/playlist.m3u8"
     ],
@@ -2562,6 +2669,7 @@
     "rank": 1103,
     "excluded": false,
     "checked": false,
+    "transliteration": "big planet",
     "urls": [
       "https://mhd116.iptv2022.com/p/L70y-PxEeHY9swQ7elYU3A,1688072418/streaming/big_planet/324/1/index.m3u8",
       "http://178.217.72.66:8080/big_planet/index.m3u8",
@@ -2580,6 +2688,7 @@
     "rank": 1104,
     "excluded": false,
     "checked": false,
+    "transliteration": "bober",
     "urls": [
       "http://88.212.15.50/live/test_bober/playlist.m3u8"
     ],
@@ -2596,6 +2705,7 @@
     "rank": 1105,
     "excluded": false,
     "checked": true,
+    "transliteration": "bollywood hd",
     "urls": [
       "http://185.121.1.163:8083/Bollywood/index.m3u8",
       "http://176.118.197.101/Bollywood_HD/index.m3u8",
@@ -2618,6 +2728,7 @@
     "rank": 1106,
     "excluded": false,
     "checked": false,
+    "transliteration": "bollywood hd russia",
     "urls": [
       "https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8"
     ],
@@ -2634,6 +2745,7 @@
     "rank": 1107,
     "excluded": true,
     "checked": false,
+    "transliteration": "bridge classic",
     "urls": [
       "https://mhd116.iptv2022.com/p/xA65FU3mVvV7H3h7_46oRw,1688072422/streaming/br_classic/324/1/index.m3u8",
       "http://77.235.1.19:8000/play/a04e/index.m3u8"
@@ -2651,6 +2763,7 @@
     "rank": 1108,
     "excluded": true,
     "checked": false,
+    "transliteration": "bridge dance",
     "urls": [],
     "verifiedUrls": []
   },
@@ -2664,6 +2777,7 @@
     "rank": 1109,
     "excluded": true,
     "checked": false,
+    "transliteration": "bridge deluxe",
     "urls": [
       "https://mhd116.iptv2022.com/p/61iYbCXwX5NBpncGFNDXvg,1688072422/streaming/br_delux/324/1/index.m3u8",
       "http://31.148.48.15/Bridge_TV_HD/index.m3u8",
@@ -2683,6 +2797,7 @@
     "rank": 1110,
     "excluded": true,
     "checked": false,
+    "transliteration": "bridge hits",
     "urls": [
       "https://mhd116.iptv2022.com/p/3vnDHngGXQVk2bJViXD7ZQ,1688072422/streaming/br_dance/324/1/index.m3u8",
       "http://31.148.48.15/Bridge_TV_Dance/index.m3u8",
@@ -2701,6 +2816,7 @@
     "rank": 1111,
     "excluded": true,
     "checked": false,
+    "transliteration": "bridge jazz",
     "urls": [],
     "verifiedUrls": []
   },
@@ -2714,6 +2830,7 @@
     "rank": 1112,
     "excluded": true,
     "checked": false,
+    "transliteration": "bridge rap",
     "urls": [],
     "verifiedUrls": []
   },
@@ -2727,6 +2844,7 @@
     "rank": 1113,
     "excluded": true,
     "checked": false,
+    "transliteration": "bridge rnb",
     "urls": [],
     "verifiedUrls": []
   },
@@ -2740,6 +2858,7 @@
     "rank": 1114,
     "excluded": false,
     "checked": true,
+    "transliteration": "bridge rock",
     "urls": [
       "http://178.134.1.158:8081/BRIDGEROCK/index.m3u8",
       "http://178.212.71.253:8000/play/101/index.m3u8"
@@ -2759,6 +2878,7 @@
     "rank": 1115,
     "excluded": true,
     "checked": false,
+    "transliteration": "bridge soul",
     "urls": [],
     "verifiedUrls": []
   },
@@ -2772,6 +2892,7 @@
     "rank": 1116,
     "excluded": true,
     "checked": false,
+    "transliteration": "bridge symphony",
     "urls": [],
     "verifiedUrls": []
   },
@@ -2785,6 +2906,7 @@
     "rank": 1117,
     "excluded": true,
     "checked": false,
+    "transliteration": "bridge vostok",
     "urls": [],
     "verifiedUrls": []
   },
@@ -2798,6 +2920,7 @@
     "rank": 1118,
     "excluded": true,
     "checked": true,
+    "transliteration": "bst",
     "urls": [
       "http://bst.bratsk.ru/hls/bst2/index.m3u8"
     ],
@@ -2816,6 +2939,7 @@
     "rank": 1119,
     "excluded": true,
     "checked": true,
+    "transliteration": "channel 4",
     "urls": [
       "http://tele2dvrnat01-02.cdnvideo.ru:80/stream/NAT_EKB1/hls/1024x576@2024/playlist.m3u8"
     ],
@@ -2834,6 +2958,7 @@
     "rank": 1120,
     "excluded": true,
     "checked": true,
+    "transliteration": "channel 8",
     "urls": [
       "http://tshift-1.telecoma.tv/8channel/index.m3u8",
       "http://live-11cinema.cdnvideo.net/11cinemanet/11cinemanet/playlist.m3u8",
@@ -2857,6 +2982,7 @@
     "rank": 1121,
     "excluded": true,
     "checked": true,
+    "transliteration": "channel 8 novosibirsk",
     "urls": [
       "https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8"
     ],
@@ -2875,6 +3001,7 @@
     "rank": 1122,
     "excluded": true,
     "checked": true,
+    "transliteration": "channel 10",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/79e3e4033cb944a044e04793dbe4b2ae31586cdd7db7c8aa0d53cac58de21246.png"
@@ -2889,6 +3016,7 @@
     "rank": 1123,
     "excluded": true,
     "checked": true,
+    "transliteration": "channel 12",
     "urls": [
       "https://12channel.bonus-tv.ru/cdn/12channel/playlist.m3u8",
       "https://streaming.thestream.cyou/live/7004.m3u8"
@@ -2908,6 +3036,7 @@
     "rank": 1124,
     "excluded": true,
     "checked": true,
+    "transliteration": "channel-16",
     "urls": [
       "http://serv25.vintera.tv:8081/test/k16/playlist.m3u8"
     ],
@@ -2926,6 +3055,7 @@
     "rank": 1125,
     "excluded": false,
     "checked": false,
+    "transliteration": "cinema",
     "urls": [
       "http://flussonic.linkintel.ru/cinema/index.m3u8",
       "http://catchup.videoline.ru/cinema/playlist.m3u8",
@@ -2948,6 +3078,7 @@
     "rank": 1726,
     "excluded": false,
     "checked": true,
+    "transliteration": "avtogid",
     "urls": [
       "https://cityeden.catcast.tv/content/47515/index.m3u8"
     ],
@@ -2966,6 +3097,7 @@
     "rank": 1727,
     "excluded": false,
     "checked": true,
+    "transliteration": "birma play",
     "urls": [
       "https://cityeden.catcast.tv/content/34364/index.m3u8"
     ],
@@ -2984,6 +3116,7 @@
     "rank": 1728,
     "excluded": false,
     "checked": true,
+    "transliteration": "city eden classic music",
     "urls": [
       "https://cityeden.catcast.tv/content/47400/index.m3u8"
     ],
@@ -3002,6 +3135,7 @@
     "rank": 1729,
     "excluded": false,
     "checked": true,
+    "transliteration": "city eden kinoaction",
     "urls": [
       "https://cityeden.catcast.tv/content/41333/index.m3u8"
     ],
@@ -3020,6 +3154,7 @@
     "rank": 1730,
     "excluded": false,
     "checked": true,
+    "transliteration": "city eden kinoart",
     "urls": [
       "https://cityeden.catcast.tv/content/38398/index.m3u8"
     ],
@@ -3038,6 +3173,7 @@
     "rank": 1731,
     "excluded": false,
     "checked": true,
+    "transliteration": "city eden kinoasia",
     "urls": [
       "https://cityeden.catcast.tv/content/34393/index.m3u8"
     ],
@@ -3056,6 +3192,7 @@
     "rank": 1732,
     "excluded": false,
     "checked": true,
+    "transliteration": "city eden kinodetektiv",
     "urls": [
       "https://cityeden.catcast.tv/content/41327/index.m3u8"
     ],
@@ -3074,6 +3211,7 @@
     "rank": 1733,
     "excluded": false,
     "checked": true,
+    "transliteration": "city eden kinodok",
     "urls": [
       "https://cityeden.catcast.tv/content/38354/index.m3u8"
     ],
@@ -3092,6 +3230,7 @@
     "rank": 1734,
     "excluded": false,
     "checked": true,
+    "transliteration": "city eden kinodrama",
     "urls": [
       "https://cityeden.catcast.tv/content/45269/index.m3u8"
     ],
@@ -3110,6 +3249,7 @@
     "rank": 1735,
     "excluded": false,
     "checked": true,
+    "transliteration": "city eden kinofantastika",
     "urls": [
       "https://cityeden.catcast.tv/content/45268/index.m3u8"
     ],
@@ -3128,6 +3268,7 @@
     "rank": 1736,
     "excluded": false,
     "checked": true,
+    "transliteration": "city eden kinoklassika",
     "urls": [
       "https://cityeden.catcast.tv/content/34185/index.m3u8"
     ],
@@ -3146,6 +3287,7 @@
     "rank": 1737,
     "excluded": false,
     "checked": true,
+    "transliteration": "city eden kinokomediya",
     "urls": [
       "https://cityeden.catcast.tv/content/41331/index.m3u8"
     ],
@@ -3164,6 +3306,7 @@
     "rank": 1738,
     "excluded": false,
     "checked": true,
+    "transliteration": "city eden kinomistika",
     "urls": [
       "https://cityeden.catcast.tv/content/40783/index.m3u8"
     ],
@@ -3182,6 +3325,7 @@
     "rank": 1739,
     "excluded": false,
     "checked": false,
+    "transliteration": "city eden kinosemya",
     "urls": [
       "https://v2.catcast.tv/content/38128/index.m3u8"
     ],
@@ -3198,6 +3342,7 @@
     "rank": 1740,
     "excluded": false,
     "checked": true,
+    "transliteration": "city eden medzdrav",
     "urls": [
       "https://cityeden.catcast.tv/content/47519/index.m3u8"
     ],
@@ -3216,6 +3361,7 @@
     "rank": 1741,
     "excluded": false,
     "checked": true,
+    "transliteration": "city eden play",
     "urls": [
       "https://cityeden.catcast.tv/content/34100/index.m3u8"
     ],
@@ -3234,6 +3380,7 @@
     "rank": 1742,
     "excluded": false,
     "checked": true,
+    "transliteration": "city eden recepty gurmana",
     "urls": [
       "https://cityeden.catcast.tv/content/47516/index.m3u8"
     ],
@@ -3252,6 +3399,7 @@
     "rank": 1743,
     "excluded": false,
     "checked": true,
+    "transliteration": "city eden sirtaki tv",
     "urls": [
       "https://cityeden.catcast.tv/content/46421/index.m3u8"
     ],
@@ -3270,6 +3418,7 @@
     "rank": 1744,
     "excluded": false,
     "checked": true,
+    "transliteration": "city eden telenovella",
     "urls": [
       "https://cityeden.catcast.tv/content/46209/index.m3u8"
     ],
@@ -3288,6 +3437,7 @@
     "rank": 1745,
     "excluded": false,
     "checked": true,
+    "transliteration": "city eden tv",
     "urls": [
       "https://cityeden.catcast.tv/content/34246/index.m3u8"
     ],
@@ -3306,6 +3456,7 @@
     "rank": 1746,
     "excluded": true,
     "checked": false,
+    "transliteration": "crimea 24",
     "urls": [
       "https://streaming.televizor-24-tochka.ru/live/28.m3u8",
       "https://cdn.1tvcrimea.ru/24tvcrimea.m3u8"
@@ -3325,6 +3476,7 @@
     "rank": 1747,
     "excluded": false,
     "checked": true,
+    "transliteration": "nastoyashchee vremya",
     "urls": [
       "https://rfe-ingest.akamaized.net/hls/live/2033043/tvmc05/master.m3u8"
     ],
@@ -3343,6 +3495,7 @@
     "rank": 1748,
     "excluded": false,
     "checked": false,
+    "transliteration": "da vinci",
     "urls": [
       "https://okkotv-live.cdnvideo.ru/channel/Da_Vinci.m3u8",
       "http://178.217.72.66:8080/Da_Vinchi/index.m3u8",
@@ -3362,6 +3515,7 @@
     "rank": 1749,
     "excluded": true,
     "checked": true,
+    "transliteration": "dagestan",
     "urls": [
       "https://dagestan.mediacdn.ru/cdn/dagestan/playlist.m3u8"
     ],
@@ -3382,6 +3536,7 @@
     "rank": 1750,
     "excluded": false,
     "checked": true,
+    "transliteration": "dancehits 80",
     "urls": [
       "http://dancehits80.denvs.ru:8080/index.m3u8"
     ],
@@ -3400,6 +3555,7 @@
     "rank": 1151,
     "excluded": false,
     "checked": false,
+    "transliteration": "detvora+",
     "urls": [
       "https://cdn.rostelekom-tv.xyz/live/WAYU4PTJ_VVz4wAQ.m3u8"
     ],
@@ -3418,6 +3574,7 @@
     "rank": 1152,
     "excluded": false,
     "checked": true,
+    "transliteration": "doktor",
     "urls": [
       "http://178.134.1.158:8081/doktor/index.m3u8",
       "http://31.148.48.15/Doktor/index.m3u8"
@@ -3437,6 +3594,7 @@
     "rank": 1153,
     "excluded": false,
     "checked": false,
+    "transliteration": "docubox russia",
     "urls": [
       "http://dtv.vol.net.ua/DOCUBOX-HD/index.m3u8"
     ],
@@ -3453,6 +3611,7 @@
     "rank": 1154,
     "excluded": false,
     "checked": false,
+    "transliteration": "dom kino premium",
     "urls": [
       "http://31.148.48.15/Dom_Kino_Premium_HD/index.m3u8"
     ],
@@ -3469,6 +3628,7 @@
     "rank": 1155,
     "excluded": false,
     "checked": false,
+    "transliteration": "domashnie zhivotnye",
     "urls": [],
     "verifiedUrls": []
   },
@@ -3482,6 +3642,7 @@
     "rank": 1156,
     "excluded": true,
     "checked": false,
+    "transliteration": "don 24",
     "urls": [
       "https://donmedia.bonus-tv.ru/cdn/donmedia/playlist.m3u8"
     ],
@@ -3500,6 +3661,7 @@
     "rank": 1157,
     "excluded": false,
     "checked": true,
+    "transliteration": "dorama",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/364434af7758c28b66188179f90b87abefe4a2a367629d19a1096a7eb1d4114e.png"
@@ -3514,6 +3676,7 @@
     "rank": 1158,
     "excluded": false,
     "checked": false,
+    "transliteration": "duma tv",
     "urls": [
       "http://185.23.80.23:8080/DumaTV/index.m3u8"
     ],
@@ -3530,6 +3693,7 @@
     "rank": 1159,
     "excluded": true,
     "checked": false,
+    "transliteration": "english class",
     "urls": [
       "http://31.148.48.15/English_club_TV_HD/index.m3u8"
     ],
@@ -3546,6 +3710,7 @@
     "rank": 1160,
     "excluded": true,
     "checked": true,
+    "transliteration": "enisey",
     "urls": [
       "https://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8",
       "http://tshift-1.telecoma.tv/enisei/index.m3u8"
@@ -3566,6 +3731,7 @@
     "rank": 1161,
     "excluded": true,
     "checked": false,
+    "transliteration": "eurasia",
     "urls": [
       "https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8"
     ],
@@ -3584,6 +3750,7 @@
     "rank": 25,
     "excluded": false,
     "checked": true,
+    "transliteration": "euronews na russkom",
     "urls": [
       "https://cdn-euronews.akamaized.net/live/eds/euronews-ru/25071/index.m3u8",
       "https://euronewsru.akamaized.net/hls/live/2037022/euronewsru/master.m3u8"
@@ -3603,6 +3770,7 @@
     "rank": 1163,
     "excluded": false,
     "checked": false,
+    "transliteration": "eurosport 1 russia",
     "urls": [
       "https://s7.iptv-24.net/1439/playlist.m3u8"
     ],
@@ -3619,6 +3787,7 @@
     "rank": 1164,
     "excluded": false,
     "checked": false,
+    "transliteration": "eurosport 2 russia",
     "urls": [
       "https://s7.iptv-24.net/1452/playlist.m3u8"
     ],
@@ -3635,6 +3804,7 @@
     "rank": 1165,
     "excluded": false,
     "checked": false,
+    "transliteration": "evrokino",
     "urls": [
       "http://176.118.197.101/Evrokino/index.m3u8"
     ],
@@ -3651,6 +3821,7 @@
     "rank": 1166,
     "excluded": false,
     "checked": false,
+    "transliteration": "extreme sports channel",
     "urls": [
       "http://46.32.176.50/extremesport/index.m3u8"
     ],
@@ -3666,6 +3837,7 @@
     "rank": 1167,
     "excluded": false,
     "checked": true,
+    "transliteration": "fan",
     "urls": [
       "https://hls.goodgame.ru/hls/157239.m3u8",
       "http://31.148.48.15/Fan/index.m3u8",
@@ -3686,6 +3858,7 @@
     "rank": 1168,
     "excluded": false,
     "checked": false,
+    "transliteration": "fashion&lifestyle",
     "urls": [
       "http://31.148.48.15/Fashion_One_HD/index.m3u8",
       "http://streaming-iptv.voka.tv/eyJvc19uYW1lIjoiV2luZG93cyIsInVzZXJfdWlkIjoiYW5vbnltb3VzXzBmZDgwYmY0LTMxMDctNDkyMy05ODQ5LTFmMTg5MzljMzc0NyIsInByb3RvY29sIjoiaGxzIiwiZHJtIjoic3BidHZjYXMiLCJzZXNzaW9uX2lkIjoiZjQxYjJkMmUtZmYxOS00Yzk1LWJhMjMtZWJmYjA2YzY4ODY2IiwiZG9tYWluX25hbWUiOiJzdHJlYW1pbmctaXB0di52b2thLnR2IiwiaXBfYWRkcmVzcyI6IjEyOC42OS4xNzguNjUiLCJleHBpcmF0aW9uX2RhdGUiOiIyMDIzLTA2LTI5VDE4OjUyOjQ3WiIsInN0cmVhbV9uYW1lIjoiNjA1NCIsInN0cmVhbV9wYXRoIjoiL2lwX3Y1IiwiZGF0YWNlbnRlciI6ImludCIsInByb2plY3QiOiJ2b2thX3Byb2R1Y3Rpb24ifQ%3D%3D/MCwCFBxSVnyJNHndroSq4Zq_QS2Cl_EZAhQetOGMm4J0BTBjKJXCXpe70BvxVA%3D%3D/ip_v5/6054.m3u8"
@@ -3703,6 +3876,7 @@
     "rank": 1169,
     "excluded": false,
     "checked": true,
+    "transliteration": "fashiontv",
     "urls": [
       "http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8",
       "https://mhd116.iptv2022.com/p/LKtEObPgUh4wgzxIupMx4A,1688072416/streaming/fashion/324/1/index.m3u8",
@@ -3724,6 +3898,7 @@
     "rank": 1170,
     "excluded": false,
     "checked": false,
+    "transliteration": "feniks plus kino",
     "urls": [
       "http://31.148.48.15/Feniks_plus_kino/index.m3u8"
     ],
@@ -3740,6 +3915,7 @@
     "rank": 1171,
     "excluded": false,
     "checked": false,
+    "transliteration": "fon tv",
     "urls": [
       "https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8",
       "https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8"
@@ -3757,6 +3933,7 @@
     "rank": 1172,
     "excluded": true,
     "checked": false,
+    "transliteration": "friday! international kazakhstan",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/8585e5f4f6c3d887e2b467ef0aab2b7e6546f1c4ae7539374d05b462848d975d.png"
@@ -3771,6 +3948,7 @@
     "rank": 1173,
     "excluded": true,
     "checked": false,
+    "transliteration": "gorodskoy telekanal",
     "urls": [
       "https://gtk.tv/hls/gtyar.m3u8"
     ],
@@ -3787,6 +3965,7 @@
     "rank": 1174,
     "excluded": false,
     "checked": true,
+    "transliteration": "govorit moskva",
     "urls": [
       "https://video.govoritmoskva.ru/rufm/index.m3u8"
     ],
@@ -3805,6 +3984,7 @@
     "rank": 1175,
     "excluded": true,
     "checked": true,
+    "transliteration": "groznyj",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/11b4e5aa936e70a288f90bad15bec41a843f07d82beb3d065ef8ccbe6c15895c.png"
@@ -3819,6 +3999,7 @@
     "rank": 1176,
     "excluded": true,
     "checked": true,
+    "transliteration": "gubernia samara",
     "urls": [
       "http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8"
     ],
@@ -3837,6 +4018,7 @@
     "rank": 1177,
     "excluded": false,
     "checked": false,
+    "transliteration": "hollywood",
     "urls": [
       "http://31.148.48.15/MGM_HD/index.m3u8",
       "http://178.217.72.66:8080/hollywood/index.m3u8",
@@ -3859,6 +4041,7 @@
     "rank": 1178,
     "excluded": false,
     "checked": true,
+    "transliteration": "home 4k",
     "urls": [
       "http://178.217.72.66:8080/HOME_4K/index.m3u8"
     ],
@@ -3875,6 +4058,7 @@
     "rank": 1179,
     "excluded": true,
     "checked": true,
+    "transliteration": "hope channel russia",
     "urls": [
       "https://live-tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8",
       "https://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8"
@@ -3897,6 +4081,7 @@
     "rank": 1180,
     "excluded": false,
     "checked": true,
+    "transliteration": "khoroshee kino",
     "urls": [
       "https://live-rian.cdnvideo.ru/rian/rus-radio/playlist.m3u8"
     ],
@@ -3915,6 +4100,7 @@
     "rank": 1181,
     "excluded": false,
     "checked": false,
+    "transliteration": "illusion+",
     "urls": [
       "http://176.118.197.101/Illuzion+/index.m3u8"
     ],
@@ -3931,6 +4117,7 @@
     "rank": 1182,
     "excluded": false,
     "checked": false,
+    "transliteration": "india",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/a95c05af79a97a9066bee5a822f98ab2c399abc052052ea9a1e882014330dbc2.png"
@@ -3945,6 +4132,7 @@
     "rank": 1183,
     "excluded": true,
     "checked": true,
+    "transliteration": "ingushetia",
     "urls": [
       "https://ingushetia.mediacdn.ru/cdn/ingushetia/playlist.m3u8"
     ],
@@ -3963,6 +4151,7 @@
     "rank": 1184,
     "excluded": true,
     "checked": true,
+    "transliteration": "istoki",
     "urls": [
       "https://istoki.tv/live/stream1/playlist.m3u8"
     ],
@@ -3981,6 +4170,7 @@
     "rank": 1185,
     "excluded": false,
     "checked": false,
+    "transliteration": "istoriya",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/3640a63f7a01f96c3f899f18249c27e7f77f0b1a09e573c9e2eb147d410d17d6.png"
@@ -3995,6 +4185,7 @@
     "rank": 18,
     "excluded": false,
     "checked": true,
+    "transliteration": "izvestiya",
     "urls": [
       "http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8"
     ],
@@ -4013,6 +4204,7 @@
     "rank": 1187,
     "excluded": true,
     "checked": true,
+    "transliteration": "kavkaz 24",
     "urls": [
       "https://live-gtrk.smotrim.ru/vgtrk/stavropol/kavkaz24-hd/index.m3u8"
     ],
@@ -4033,6 +4225,7 @@
     "rank": 1188,
     "excluded": false,
     "checked": true,
+    "transliteration": "kineko",
     "urls": [
       "http://185.121.1.163:8083/Kineko/index.m3u8",
       "http://31.148.48.15/Kineko_HD/index.m3u8",
@@ -4054,6 +4247,7 @@
     "rank": 1189,
     "excluded": false,
     "checked": true,
+    "transliteration": "kino 1",
     "urls": [
       "http://kino-1.catcast.tv/content/38617/index.m3u8"
     ],
@@ -4072,6 +4266,7 @@
     "rank": 1190,
     "excluded": false,
     "checked": false,
+    "transliteration": "kino 24",
     "urls": [
       "http://sirius.greenhosting.ru/Kino24Ru/video.m3u8",
       "http://77.235.1.19:8000/play/a012/index.m3u8"
@@ -4089,6 +4284,7 @@
     "rank": 1191,
     "excluded": false,
     "checked": false,
+    "transliteration": "kinohit",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/b86f15b52ca5d2986e20ea49a789ba4f7119b64f7cdaadc19b923fbc05795307.png"
@@ -4103,6 +4299,7 @@
     "rank": 1192,
     "excluded": false,
     "checked": false,
+    "transliteration": "kinokomedija",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/972b054d53d37e73cf616e61e4e6e0a14bd43e1165cb04d65d3c96a991d081df.png"
@@ -4119,6 +4316,7 @@
     "rank": 1193,
     "excluded": false,
     "checked": true,
+    "transliteration": "kinoman",
     "urls": [
       "http://185.121.1.163:8083/Kinoman/index.m3u8"
     ],
@@ -4139,6 +4337,7 @@
     "rank": 1194,
     "excluded": false,
     "checked": true,
+    "transliteration": "kinomiks",
     "urls": [
       "http://185.121.1.163:8083/Kinomiks/index.m3u8",
       "http://93.170.254.17/Kinomiks/index.m3u8"
@@ -4158,6 +4357,7 @@
     "rank": 1195,
     "excluded": false,
     "checked": false,
+    "transliteration": "kinopokaz",
     "urls": [
       "http://31.148.48.15/Kinopokaz/index.m3u8"
     ],
@@ -4176,6 +4376,7 @@
     "rank": 1196,
     "excluded": false,
     "checked": true,
+    "transliteration": "kinopremera",
     "urls": [
       "http://185.121.1.163:8083/Kinopremyera/index.m3u8"
     ],
@@ -4194,6 +4395,7 @@
     "rank": 1197,
     "excluded": false,
     "checked": false,
+    "transliteration": "kinosat",
     "urls": [
       "http://31.148.48.15/Kineko/index.m3u8"
     ],
@@ -4212,6 +4414,7 @@
     "rank": 1198,
     "excluded": false,
     "checked": true,
+    "transliteration": "kinosemya",
     "urls": [
       "http://185.121.1.163:8083/Kinosemya/index.m3u8"
     ],
@@ -4230,6 +4433,7 @@
     "rank": 1199,
     "excluded": false,
     "checked": false,
+    "transliteration": "kinosvidanie",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/1afd2bf3bee96119abf8d0ff97af91b241eecfba3ae88f455e4c9859ad7c250d.png"
@@ -4246,6 +4450,7 @@
     "rank": 1200,
     "excluded": false,
     "checked": true,
+    "transliteration": "kinouzhas",
     "urls": [
       "http://185.121.1.163:8083/Kinouzhas/index.m3u8"
     ],
@@ -4266,6 +4471,7 @@
     "rank": 1201,
     "excluded": false,
     "checked": true,
+    "transliteration": "klyukva tv",
     "urls": [
       "https://klukva.mediacdn.ru/cdn/klukva/playlist.m3u8"
     ],
@@ -4284,6 +4490,7 @@
     "rank": 1202,
     "excluded": true,
     "checked": false,
+    "transliteration": "kn music tv",
     "urls": [
       "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8"
     ],
@@ -4300,6 +4507,7 @@
     "rank": 1203,
     "excluded": false,
     "checked": false,
+    "transliteration": "komedia",
     "urls": [
       "http://176.118.197.101/Komediya/index.m3u8"
     ],
@@ -4318,6 +4526,7 @@
     "rank": 1204,
     "excluded": false,
     "checked": true,
+    "transliteration": "kongress tv",
     "urls": [
       "https://live-3.otcnet.ru/congresstv/index.m3u8",
       "https://stitch.teletarget.ru/api/v1/hls/504/158/index.m3u8"
@@ -4339,6 +4548,7 @@
     "rank": 1205,
     "excluded": false,
     "checked": true,
+    "transliteration": "krik-tv",
     "urls": [
       "http://cdn-01.bonus-tv.ru/kriktv_edge/playlist.m3u8"
     ],
@@ -4357,6 +4567,7 @@
     "rank": 1206,
     "excluded": false,
     "checked": false,
+    "transliteration": "kto est kto",
     "urls": [
       "http://31.148.48.15/Kto_est_kto/index.m3u8"
     ],
@@ -4373,6 +4584,7 @@
     "rank": 1207,
     "excluded": true,
     "checked": false,
+    "transliteration": "kuban 24",
     "urls": [
       "http://dmi3y-tv.online/hls/zabava/region/MAYK/CH_MAYKOP.m3u8",
       "https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_KUBAN24/variant.m3u8"
@@ -4390,6 +4602,7 @@
     "rank": 1208,
     "excluded": false,
     "checked": true,
+    "transliteration": "kulinar tv",
     "urls": [
       "https://api.alpaca.t62a.com/hls/9110/stream0.m3u8"
     ],
@@ -4408,6 +4621,7 @@
     "rank": 1209,
     "excluded": true,
     "checked": true,
+    "transliteration": "kuraj-tv",
     "urls": [
       "https://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8"
     ],
@@ -4426,6 +4640,7 @@
     "rank": 1210,
     "excluded": false,
     "checked": false,
+    "transliteration": "lapki live",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/826ff4db30b433f1cbe1691086b99888c14772c0d2ca5148e68d29d54ccf32c6.png"
@@ -4440,6 +4655,7 @@
     "rank": 1211,
     "excluded": true,
     "checked": false,
+    "transliteration": "ldpr tv",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/fc11582853bc642fd65c794bbebd3a796cad9c03bc19df2d77b9536d51df9bb6.png"
@@ -4454,6 +4670,7 @@
     "rank": 1212,
     "excluded": true,
     "checked": false,
+    "transliteration": "legendarnyy 24",
     "urls": [
       "https://sevas.1tvcrimea.ru/legendarniy24.m3u8"
     ],
@@ -4470,6 +4687,7 @@
     "rank": 1213,
     "excluded": true,
     "checked": false,
+    "transliteration": "leomax 24",
     "urls": [
       "https://tvshops.bonus-tv.ru/cdn/shop24/playlist.m3u8"
     ],
@@ -4486,6 +4704,7 @@
     "rank": 1214,
     "excluded": true,
     "checked": false,
+    "transliteration": "lugansk 24",
     "urls": [
       "https://streaming.televizor-24-tochka.ru/live/29.m3u8",
       "https://tv.gtrklnr.ru/hls/Lugansk24.m3u8"
@@ -4503,6 +4722,7 @@
     "rank": 1215,
     "excluded": true,
     "checked": false,
+    "transliteration": "magnat",
     "urls": [
       "https://s1.tv-nano.com/Magnat_HD_5119705/video.m3u8"
     ],
@@ -4519,6 +4739,7 @@
     "rank": 1216,
     "excluded": true,
     "checked": true,
+    "transliteration": "maidan",
     "urls": [
       "https://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8",
       "http://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8"
@@ -4539,6 +4760,7 @@
     "rank": 1217,
     "excluded": false,
     "checked": false,
+    "transliteration": "mama",
     "urls": [
       "http://flussonic.linkintel.ru/mama/index.m3u8"
     ],
@@ -4555,6 +4777,7 @@
     "rank": 1218,
     "excluded": false,
     "checked": false,
+    "transliteration": "match! boets",
     "urls": [
       "http://31.148.48.15/Match_Boec/index.m3u8"
     ],
@@ -4571,6 +4794,7 @@
     "rank": 1219,
     "excluded": false,
     "checked": false,
+    "transliteration": "match! planeta",
     "urls": [
       "http://212.0.211.102:9999/play/a00b/index.m3u8"
     ],
@@ -4589,6 +4813,7 @@
     "rank": 1220,
     "excluded": false,
     "checked": true,
+    "transliteration": "match! premer",
     "urls": [
       "http://185.23.80.23:8080/MATCH_PREMIER/index.m3u8"
     ],
@@ -4607,6 +4832,7 @@
     "rank": 1221,
     "excluded": false,
     "checked": false,
+    "transliteration": "match! strana",
     "urls": [
       "http://31.148.48.15/Match_Strana/index.m3u8",
       "http://ukr.ukrainske.tv/134/keytvainua/video.m3u8"
@@ -4623,6 +4849,7 @@
     "rank": 1222,
     "excluded": true,
     "checked": false,
+    "transliteration": "match! ultra",
     "urls": [
       "http://tv.tuva.ru/machtv/index.m3u8",
       "http://45.132.87.69:8080/match/index.m3u8",
@@ -4642,6 +4869,7 @@
     "rank": 1223,
     "excluded": false,
     "checked": false,
+    "transliteration": "mcm top",
     "urls": [
       "http://46.32.176.50/mcmtop/index.m3u8",
       "http://92.100.39.32:2289/play/a05m/index.m3u8"
@@ -4659,6 +4887,7 @@
     "rank": 1224,
     "excluded": true,
     "checked": false,
+    "transliteration": "millet",
     "urls": [
       "https://live1.1tvcrimea.ru/milletlive.m3u8"
     ],
@@ -4675,6 +4904,7 @@
     "rank": 1225,
     "excluded": false,
     "checked": false,
+    "transliteration": "mini disco",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/a7a3782b4a0ee01de8518a5a1ff01ebefff0a4aca8d74cfff60ab2aa1aa902b6.png"
@@ -4689,6 +4919,7 @@
     "rank": 1226,
     "excluded": false,
     "checked": true,
+    "transliteration": "ministerstvo idey",
     "urls": [
       "https://live-minidey.cdnvideo.ru/minidey-srt/minidey/playlist.m3u8"
     ],
@@ -4709,6 +4940,7 @@
     "rank": 17,
     "excluded": false,
     "checked": true,
+    "transliteration": "mir 24",
     "urls": [
       "http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8"
     ],
@@ -4727,6 +4959,7 @@
     "rank": 1228,
     "excluded": true,
     "checked": false,
+    "transliteration": "mir belogorya",
     "urls": [
       "http://mirbelogorya.ru:8080/mirbelogorya/index.m3u8",
       "http://stream.tvbelgorod.ru:8080/mirbelogorya/index.m3u8"
@@ -4744,6 +4977,7 @@
     "rank": 1229,
     "excluded": false,
     "checked": false,
+    "transliteration": "mir seriala",
     "urls": [
       "http://176.118.197.101/MirSeriala/index.m3u8"
     ],
@@ -4760,6 +4994,7 @@
     "rank": 1230,
     "excluded": false,
     "checked": true,
+    "transliteration": "mma-tv.com",
     "urls": [
       "https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8",
       "http://192.162.64.99:5300/play/a029/index.m3u8",
@@ -4783,6 +5018,7 @@
     "rank": 23,
     "excluded": false,
     "checked": true,
+    "transliteration": "mosfilm. zolotaya kollektsiya",
     "urls": [
       "http://185.121.1.163:8083/Mosfilm/index.m3u8",
       "http://31.222.235.15/mosfilm/index.m3u8"
@@ -4802,6 +5038,7 @@
     "rank": 1232,
     "excluded": true,
     "checked": true,
+    "transliteration": "moskva. doveriye",
     "urls": [
       "https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8"
     ],
@@ -4820,6 +5057,7 @@
     "rank": 1233,
     "excluded": false,
     "checked": true,
+    "transliteration": "moy mir",
     "urls": [
       "https://moymir.ru/hls/onair.m3u8"
     ],
@@ -4839,6 +5077,7 @@
     "multiplex": true,
     "excluded": false,
     "checked": true,
+    "transliteration": "mtv volgograd",
     "urls": [
       "http://hls.volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3u8"
     ],
@@ -4857,6 +5096,7 @@
     "rank": 1235,
     "excluded": false,
     "checked": false,
+    "transliteration": "mult i muzyka",
     "urls": [
       "http://31.148.48.15/Multimuzika/index.m3u8"
     ],
@@ -4873,6 +5113,7 @@
     "rank": 1236,
     "excluded": true,
     "checked": true,
+    "transliteration": "muz soyuz",
     "urls": [
       "https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8"
     ],
@@ -4893,6 +5134,7 @@
     "rank": 1237,
     "excluded": false,
     "checked": true,
+    "transliteration": "muzhskoe kino",
     "urls": [
       "http://185.121.1.163:8083/MuzhskoeKino/index.m3u8"
     ],
@@ -4911,6 +5153,7 @@
     "rank": 1238,
     "excluded": false,
     "checked": false,
+    "transliteration": "muzhskoy hd",
     "urls": [
       "https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8"
     ],
@@ -4927,6 +5170,7 @@
     "rank": 1239,
     "excluded": false,
     "checked": true,
+    "transliteration": "muzyka 1",
     "urls": [
       "https://kino-1.catcast.tv/content/37745/index.m3u8"
     ],
@@ -4945,6 +5189,7 @@
     "rank": 1240,
     "excluded": false,
     "checked": true,
+    "transliteration": "muzyka kino",
     "urls": [
       "https://kino-1.catcast.tv/content/37739/index.m3u8"
     ],
@@ -4963,6 +5208,7 @@
     "rank": 1241,
     "excluded": false,
     "checked": false,
+    "transliteration": "muzyka pervogo",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/16e920ce2ff1477bcbf8898deadd1813c37bef0d80b6ed57093196eef8797903.png"
@@ -4977,6 +5223,7 @@
     "rank": 1242,
     "excluded": false,
     "checked": true,
+    "transliteration": "nano hd",
     "urls": [
       "http://185.23.80.23:8080/NANO_HD/index.m3u8",
       "http://s1.tv-nano.com/Nano_rec/index.m3u8",
@@ -5000,6 +5247,7 @@
     "rank": 1243,
     "excluded": false,
     "checked": false,
+    "transliteration": "nasha tema",
     "urls": [
       "https://fonbet.mediacdn.ru/live/nashatema/playlist.m3u8"
     ],
@@ -5016,6 +5264,7 @@
     "rank": 1244,
     "excluded": false,
     "checked": false,
+    "transliteration": "national geographic wild",
     "urls": [
       "http://45.159.74.22/NatGeoWild/tracks-v1a1/mono.m3u8",
       "http://178.217.72.66:8080/Nat_Geo_Wild/index.m3u8"
@@ -5032,6 +5281,7 @@
     "rank": 1245,
     "excluded": false,
     "checked": false,
+    "transliteration": "nevskiy",
     "urls": [
       "https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8"
     ],
@@ -5048,6 +5298,7 @@
     "rank": 1246,
     "excluded": true,
     "checked": true,
+    "transliteration": "nika tv",
     "urls": [
       "https://live-nikatv.cdnvideo.ru/nikatv/nikatv.sdp/playlist.m3u8",
       "https://rt-ct-kaluga-htlive.cdn.ngenix.net/hls/CH_R01_NIKA/variant.m3u8"
@@ -5067,6 +5318,7 @@
     "rank": 1247,
     "excluded": true,
     "checked": true,
+    "transliteration": "nizhniy novgorod 24",
     "urls": [
       "https://live-gtrk.smotrim.ru/vgtrk/nigniynovgorod/nigniynovgorod24-hd/index.m3u8",
       "https://live-vestinn.cdnvideo.ru/vestinn/nn24-khl/playlist.m3u8"
@@ -5087,6 +5339,7 @@
     "rank": 1248,
     "excluded": false,
     "checked": false,
+    "transliteration": "nostalgia",
     "urls": [
       "http://176.118.197.101/Nostalgiya/index.m3u8"
     ],
@@ -5103,6 +5356,7 @@
     "rank": 1249,
     "excluded": true,
     "checked": false,
+    "transliteration": "novgorobltv",
     "urls": [
       "https://rt-nw-novg-htlive.cdn.ngenix.net/hls/CH_R02_NOVGORODTV/variant.m3u8"
     ],
@@ -5119,6 +5373,7 @@
     "rank": 1250,
     "excluded": true,
     "checked": false,
+    "transliteration": "novorossiya tv",
     "urls": [
       "http://31.131.139.253:9002/novoros/index.m3u8"
     ],
@@ -5137,6 +5392,7 @@
     "rank": 1251,
     "excluded": false,
     "checked": true,
+    "transliteration": "nst",
     "urls": [
       "https://vod.tuva.ru/nst/index.m3u8"
     ],
@@ -5155,6 +5411,7 @@
     "rank": 1252,
     "excluded": true,
     "checked": false,
+    "transliteration": "ntk 21",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/febf43e249efdc23ecb26022542182b701242d13229daeb86568becb4f46531b.png"
@@ -5169,6 +5426,7 @@
     "rank": 1253,
     "excluded": true,
     "checked": true,
+    "transliteration": "ntm",
     "urls": [
       "https://live-ntm13.cdnvideo.ru/ntm13/smil:ntm13.smil/playlist.m3u8"
     ],
@@ -5187,6 +5445,7 @@
     "rank": 1254,
     "excluded": true,
     "checked": true,
+    "transliteration": "nts",
     "urls": [
       "https://peqk71plnjy.a.trbcdn.net/livemaster/w4kz7pki62_nts_tv/playlist.m3u8"
     ],
@@ -5207,6 +5466,7 @@
     "rank": 1255,
     "excluded": false,
     "checked": true,
+    "transliteration": "ntv pravo",
     "urls": [
       "https://cdn.ntv.ru/th_pravo/playlist.m3u8"
     ],
@@ -5227,6 +5487,7 @@
     "rank": 1256,
     "excluded": false,
     "checked": true,
+    "transliteration": "ntv serial",
     "urls": [
       "https://cdn.ntv.ru/th_serial/playlist.m3u8"
     ],
@@ -5245,6 +5506,7 @@
     "rank": 1257,
     "excluded": false,
     "checked": false,
+    "transliteration": "ntv sledstviye veli",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/65ab4af559cf3c2402d1bb3b66355ca384298ca72abf5c6195d8516ffdece92d.png"
@@ -5261,6 +5523,7 @@
     "rank": 1258,
     "excluded": false,
     "checked": true,
+    "transliteration": "ntv stil",
     "urls": [
       "https://cdn.ntv.ru/th_style/playlist.m3u8"
     ],
@@ -5281,6 +5544,7 @@
     "rank": 1259,
     "excluded": false,
     "checked": true,
+    "transliteration": "ntv vitrina",
     "urls": [
       "https://cdn.ntv.ru/vitrina/index.m3u8"
     ],
@@ -5300,6 +5564,7 @@
     "rank": 1260,
     "excluded": false,
     "checked": true,
+    "transliteration": "ntv khit",
     "urls": [
       "https://cdn.ntv.ru/th_hit/playlist.m3u8",
       "http://178.134.1.158:8081/ntvhit/index.m3u8"
@@ -5320,6 +5585,7 @@
     "rank": 1261,
     "excluded": true,
     "checked": true,
+    "transliteration": "nvk sakha",
     "urls": [
       "https://live-saha.cdnvideo.ru/saha/saha/playlist.m3u8"
     ],
@@ -5338,6 +5604,7 @@
     "rank": 1262,
     "excluded": false,
     "checked": false,
+    "transliteration": "o2tv",
     "urls": [
       "https://mhd116.iptv2022.com/p/mIdbv_E1VhjI6ty4DpEFfg,1688072423/streaming/o2tv/324/1/index.m3u8",
       "http://31.148.48.15/O2_HD/index.m3u8"
@@ -5355,6 +5622,7 @@
     "rank": 1263,
     "excluded": false,
     "checked": false,
+    "transliteration": "o! international",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/ee8ce7e6be81a2c0dc3f14e29015b38b57c606bdda2e9d79dafcbc8af11adaba.png"
@@ -5371,6 +5639,7 @@
     "rank": 1264,
     "excluded": false,
     "checked": true,
+    "transliteration": "okhota i rybalka",
     "urls": [
       "http://185.121.1.163:8083/OhotaRybalka/index.m3u8"
     ],
@@ -5389,6 +5658,7 @@
     "rank": 1265,
     "excluded": false,
     "checked": false,
+    "transliteration": "okko futbol",
     "urls": [
       "http://178.124.179.122:8080/Setanta1/index.m3u8"
     ],
@@ -5405,6 +5675,7 @@
     "rank": 1266,
     "excluded": true,
     "checked": true,
+    "transliteration": "oplot 2",
     "urls": [
       "http://91.224.16.9:7779/Oplot_2/index.m3u8"
     ],
@@ -5423,6 +5694,7 @@
     "rank": 1267,
     "excluded": true,
     "checked": true,
+    "transliteration": "oplot tv",
     "urls": [
       "http://31.131.141.195:8000/play/a006/index.m3u8",
       "http://31.131.139.253:9002/oplot_hd/index.m3u8"
@@ -5442,6 +5714,7 @@
     "rank": 1268,
     "excluded": true,
     "checked": false,
+    "transliteration": "osetiya-iryston",
     "urls": [
       "https://osir.mediacdn.ru/cdn/osetia/playlist.m3u8"
     ],
@@ -5458,6 +5731,7 @@
     "rank": 1269,
     "excluded": false,
     "checked": true,
+    "transliteration": "osn",
     "urls": [
       "http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8"
     ],
@@ -5478,6 +5752,7 @@
     "rank": 1270,
     "excluded": false,
     "checked": true,
+    "transliteration": "otkrytyy mir. zdorove",
     "urls": [
       "https://v4.proofix.ru/0mir/index.m3u8"
     ],
@@ -5496,6 +5771,7 @@
     "rank": 1271,
     "excluded": true,
     "checked": true,
+    "transliteration": "otv-prim",
     "urls": [
       "https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8"
     ],
@@ -5514,6 +5790,7 @@
     "rank": 1272,
     "excluded": true,
     "checked": false,
+    "transliteration": "patriot",
     "urls": [
       "https://stream.smotrim.ru/hls2/static/playlist_4.m3u8"
     ],
@@ -5530,6 +5807,7 @@
     "rank": 1273,
     "excluded": true,
     "checked": false,
+    "transliteration": "perviy krymskiy",
     "urls": [
       "https://live1.1tvcrimea.ru/1tvcrimea.m3u8"
     ],
@@ -5546,6 +5824,7 @@
     "rank": 1274,
     "excluded": false,
     "checked": false,
+    "transliteration": "perviy otdel",
     "urls": [
       "https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8"
     ],
@@ -5562,6 +5841,7 @@
     "rank": 1275,
     "excluded": false,
     "checked": false,
+    "transliteration": "pes",
     "urls": [
       "https://cdn-dvr.ntv.ru/Pes/index.m3u8"
     ],
@@ -5578,6 +5858,7 @@
     "rank": 1276,
     "excluded": false,
     "checked": false,
+    "transliteration": "pobeda",
     "urls": [
       "https://cdn4.skygo.mn/live/disk1/Pobeda/HLSv3-FTA/Pobeda.m3u8"
     ],
@@ -5594,6 +5875,7 @@
     "rank": 1277,
     "excluded": false,
     "checked": false,
+    "transliteration": "poehali!",
     "urls": [
       "http://31.148.48.15/Poehali/index.m3u8"
     ],
@@ -5610,6 +5892,7 @@
     "rank": 1278,
     "excluded": true,
     "checked": true,
+    "transliteration": "prima",
     "urls": [
       "https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8"
     ],
@@ -5630,6 +5913,7 @@
     "rank": 1279,
     "excluded": false,
     "checked": true,
+    "transliteration": "pro biznes",
     "urls": [
       "https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8"
     ],
@@ -5648,6 +5932,7 @@
     "rank": 1280,
     "excluded": false,
     "checked": false,
+    "transliteration": "pro lyubov",
     "urls": [
       "http://hls127.freeott.top:8080/ProLubovHD/video.m3u8"
     ],
@@ -5666,6 +5951,7 @@
     "rank": 1281,
     "excluded": false,
     "checked": true,
+    "transliteration": "prodvizhenie",
     "urls": [
       "https://streaming.astrakhan.ru/proastrakhanhd/index.m3u8"
     ],
@@ -5684,6 +5970,7 @@
     "rank": 1282,
     "excluded": false,
     "checked": true,
+    "transliteration": "prosveshchenie",
     "urls": [
       "http://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8"
     ],
@@ -5702,6 +5989,7 @@
     "rank": 1283,
     "excluded": true,
     "checked": true,
+    "transliteration": "radio 1",
     "urls": [
       "https://stream.radio1.ru/memfs/49dee7fe-77ba-4e6b-8cdc-fa840535b242.m3u8"
     ],
@@ -5719,6 +6007,7 @@
     "rank": 1284,
     "excluded": true,
     "checked": false,
+    "transliteration": "radio mir",
     "urls": [
       "https://stream1.dc.beltelecom.by/radiomir/studio.stream/playlist.m3u8"
     ],
@@ -5735,6 +6024,7 @@
     "rank": 1285,
     "excluded": true,
     "checked": true,
+    "transliteration": "radio rossii",
     "urls": [
       "https://stream.smotrim.ru/hls2/radio_rus/playlist_4.m3u8"
     ],
@@ -5752,6 +6042,7 @@
     "rank": 1286,
     "excluded": true,
     "checked": false,
+    "transliteration": "radio shanson",
     "urls": [
       "http://chanson-video.hostingradio.ru:8080/hls/chansonabr/live.m3u8"
     ],
@@ -5770,6 +6061,7 @@
     "rank": 1287,
     "excluded": false,
     "checked": true,
+    "transliteration": "radost moya",
     "urls": [
       "https://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8",
       "http://31.148.48.15/Radost_moya/index.m3u8"
@@ -5791,6 +6083,7 @@
     "rank": 1288,
     "excluded": false,
     "checked": true,
+    "transliteration": "krasnaya liniya",
     "urls": [
       "http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8",
       "http://s55766.cdn.ngenix.net/s55766-media-origin/rline_low/index.m3u8"
@@ -5811,6 +6104,7 @@
     "rank": 1289,
     "excluded": false,
     "checked": false,
+    "transliteration": "retro",
     "urls": [
       "http://176.118.197.101/Retro/index.m3u8"
     ],
@@ -5827,6 +6121,7 @@
     "rank": 1290,
     "excluded": false,
     "checked": false,
+    "transliteration": "rodnoe kino",
     "urls": [
       "http://31.148.48.15/Rodnoe_kino/index.m3u8"
     ],
@@ -5843,6 +6138,7 @@
     "rank": 1291,
     "excluded": true,
     "checked": false,
+    "transliteration": "rossiya 1 vainah",
     "urls": [
       "https://live.chechensoft.ru/vainahtv/ngrp:vaynahtv_all/playlist.m3u8"
     ],
@@ -5859,6 +6155,7 @@
     "rank": 1292,
     "excluded": true,
     "checked": true,
+    "transliteration": "rt balkan",
     "urls": [
       "https://rt-srb.rttv.com/live/rtbalkan/playlist.m3u8",
       "https://rt-srb.rttv.com/dvr/rtbalkan/playlist.m3u8"
@@ -5880,6 +6177,7 @@
     "rank": 1293,
     "excluded": false,
     "checked": true,
+    "transliteration": "rt dokumentalnyy",
     "urls": [
       "https://rt-doc.rttv.com/dvr/rtdru/playlist.m3u8",
       "https://rt-rtd.rttv.com/dvr/rtdoc/playlist.m3u8"
@@ -5899,6 +6197,7 @@
     "rank": 1294,
     "excluded": false,
     "checked": false,
+    "transliteration": "rtg tv",
     "urls": [
       "http://31.148.48.15/RTG_HD/index.m3u8",
       "http://195.26.83.96:7007/play/a00n/index.m3u8",
@@ -5917,6 +6216,7 @@
     "rank": 1295,
     "excluded": false,
     "checked": false,
+    "transliteration": "rtvi",
     "urls": [
       "https://shift03.isp.bg/RTVi/index.m3u8",
       "https://s70378.cdn.ngenix.net/rtvi/index.m3u8"
@@ -5934,6 +6234,7 @@
     "rank": 1296,
     "excluded": false,
     "checked": false,
+    "transliteration": "ru.tv kids",
     "urls": [
       "https://rutvkids.ru/live/efir/index.m3u8"
     ],
@@ -5950,6 +6251,7 @@
     "rank": 1297,
     "excluded": true,
     "checked": false,
+    "transliteration": "rus",
     "urls": [
       "http://31.148.5.241/kanal_21/index.m3u8"
     ],
@@ -5966,6 +6268,7 @@
     "rank": 1298,
     "excluded": false,
     "checked": false,
+    "transliteration": "russian extreme",
     "urls": [
       "http://31.148.48.15/Russkiy_Ekstrim/index.m3u8",
       "http://89.221.57.5:8000/play/a01b/index.m3u8"
@@ -5983,6 +6286,7 @@
     "rank": 1299,
     "excluded": false,
     "checked": false,
+    "transliteration": "russkiy bestseller",
     "urls": [
       "http://31.148.48.15/Russkiy_Bestseller/index.m3u8"
     ],
@@ -5999,6 +6303,7 @@
     "rank": 1300,
     "excluded": false,
     "checked": false,
+    "transliteration": "russkiy illusion",
     "urls": [
       "http://31.148.48.15/Russkiy_illusion/index.m3u8"
     ],
@@ -6014,6 +6319,7 @@
     "rank": 1301,
     "excluded": false,
     "checked": false,
+    "transliteration": "rybalka i okhota",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/54d0315d6ff07711321fcc4c1c23e75abf5c11466b9164aed0b5f23f45587bc3.png"
@@ -6028,6 +6334,7 @@
     "rank": 1302,
     "excluded": false,
     "checked": false,
+    "transliteration": "rzd tv",
     "urls": [
       "http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8",
       "http://hls.tva.cdnvideo.ru/tva/tva.sdp/playlist.m3u8"
@@ -6045,6 +6352,7 @@
     "rank": 1303,
     "excluded": true,
     "checked": true,
+    "transliteration": "s1",
     "urls": [
       "https://sitv.ru/hls/stv.m3u8"
     ],
@@ -6063,6 +6371,7 @@
     "rank": 1304,
     "excluded": true,
     "checked": true,
+    "transliteration": "salyam",
     "urls": [
       "https://bsttv.bonus-tv.ru/cdn/salyam/playlist.m3u8"
     ],
@@ -6081,6 +6390,7 @@
     "rank": 1305,
     "excluded": true,
     "checked": true,
+    "transliteration": "samara 24",
     "urls": [
       "https://live-gtrk.smotrim.ru/vgtrk/samara/samara24-hd/index.m3u8",
       "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/samara/samara24-hd/index.m3u8",
@@ -6102,6 +6412,7 @@
     "rank": 1306,
     "excluded": true,
     "checked": true,
+    "transliteration": "samara-gis",
     "urls": [
       "https://tv.samaragis.ru/new/new/tracks-v1a1/mono.m3u8"
     ],
@@ -6119,6 +6430,7 @@
     "rank": 1307,
     "excluded": true,
     "checked": true,
+    "transliteration": "sankt-peterburg",
     "urls": [
       "https://stream.smotrim.ru/hls2/ext_spbtv/playlist_5.m3u8",
       "http://31.148.48.15/Sankt_Peterburg/index.m3u8"
@@ -6138,6 +6450,7 @@
     "rank": 1308,
     "excluded": false,
     "checked": false,
+    "transliteration": "saphire",
     "urls": [
       "http://77.232.131.211/Sapfir/manifest.m3u8"
     ],
@@ -6154,6 +6467,7 @@
     "rank": 1309,
     "excluded": true,
     "checked": false,
+    "transliteration": "seven",
     "urls": [
       "http://31.148.48.15/7TV/index.m3u8"
     ],
@@ -6170,6 +6484,7 @@
     "rank": 1310,
     "excluded": true,
     "checked": true,
+    "transliteration": "sever",
     "urls": [
       "https://2vko9pchwon.a.trbcdn.net/livemaster/8ilgc_cw63ucn03p.smil/playlist.m3u8",
       "https://live.mediacdn.ru/sr1/sever/playlist.m3u8",
@@ -6192,6 +6507,7 @@
     "rank": 1311,
     "excluded": false,
     "checked": true,
+    "transliteration": "shanson tv",
     "urls": [
       "http://catchup.videoline.ru/shanson/index.m3u8",
       "https://streaming.thestream.cyou/live/7009.m3u8",
@@ -6216,6 +6532,7 @@
     "rank": 1312,
     "excluded": true,
     "checked": true,
+    "transliteration": "shchyolkovskoe tv",
     "urls": [
       "http://stream0.tv41.ru/live.m3u8"
     ],
@@ -6234,6 +6551,7 @@
     "rank": 1313,
     "excluded": false,
     "checked": false,
+    "transliteration": "shef",
     "urls": [
       "https://cdn-dvr.ntv.ru/Shef/index.m3u8"
     ],
@@ -6250,6 +6568,7 @@
     "rank": 1314,
     "excluded": true,
     "checked": true,
+    "transliteration": "shopping live",
     "urls": [
       "https://nonmirya7cc.a.trbcdn.net/livemaster/tzrz5_sazlypl5ot.smil/playlist.m3u8",
       "http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8"
@@ -6270,6 +6589,7 @@
     "rank": 1315,
     "excluded": true,
     "checked": true,
+    "transliteration": "sibir 24",
     "urls": [
       "https://live-gtrk.smotrim.ru/vgtrk/novosibirsk/sibir24-hd/index.m3u8",
       "https://live-gtrk.smotrim.ru/vgtrk/krasnoyarsk/sibir24-hd/index.m3u8",
@@ -6291,6 +6611,7 @@
     "rank": 1316,
     "excluded": true,
     "checked": false,
+    "transliteration": "simferopol 24",
     "urls": [
       "https://simf.1tvcrimea.ru/simferopol24.m3u8"
     ],
@@ -6307,6 +6628,7 @@
     "rank": 1317,
     "excluded": false,
     "checked": false,
+    "transliteration": "skoraya pomoshch",
     "urls": [
       "https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8"
     ],
@@ -6323,6 +6645,7 @@
     "rank": 1318,
     "excluded": false,
     "checked": true,
+    "transliteration": "smotrim 100% detskoe",
     "urls": [
       "https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8",
       "https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8"
@@ -6343,6 +6666,7 @@
     "rank": 1319,
     "excluded": false,
     "checked": true,
+    "transliteration": "smotrim 100% fakty",
     "urls": [
       "https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8",
       "https://stream.smotrim.ru/hls/fasttv06/playlist_3.m3u8"
@@ -6363,6 +6687,7 @@
     "rank": 1320,
     "excluded": false,
     "checked": true,
+    "transliteration": "smotrim 100% gorkogo",
     "urls": [
       "https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8"
     ],
@@ -6381,6 +6706,7 @@
     "rank": 1321,
     "excluded": false,
     "checked": true,
+    "transliteration": "smotrim 100% k 1",
     "urls": [
       "https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8"
     ],
@@ -6399,6 +6725,7 @@
     "rank": 1322,
     "excluded": false,
     "checked": true,
+    "transliteration": "smotrim 100% klassika",
     "urls": [
       "https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8",
       "https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8"
@@ -6419,6 +6746,7 @@
     "rank": 1323,
     "excluded": false,
     "checked": true,
+    "transliteration": "smotrim 100% lyubov",
     "urls": [
       "https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8",
       "https://stream.smotrim.ru/hls/fasttv01/playlist_2.m3u8"
@@ -6439,6 +6767,7 @@
     "rank": 1324,
     "excluded": false,
     "checked": true,
+    "transliteration": "smotrim 100% muzhskoe",
     "urls": [
       "https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8",
       "https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8"
@@ -6459,6 +6788,7 @@
     "rank": 1325,
     "excluded": false,
     "checked": true,
+    "transliteration": "smotrim 100% prazdnik",
     "urls": [
       "https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8",
       "https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8"
@@ -6479,6 +6809,7 @@
     "rank": 1326,
     "excluded": false,
     "checked": true,
+    "transliteration": "smotrim 100% talk-show",
     "urls": [
       "https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8"
     ],
@@ -6499,6 +6830,7 @@
     "rank": 1327,
     "excluded": false,
     "checked": true,
+    "transliteration": "chestnyy detektiv",
     "urls": [
       "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8"
     ],
@@ -6516,6 +6848,7 @@
     "rank": 1328,
     "excluded": true,
     "checked": true,
+    "transliteration": "sochi24",
     "urls": [
       "http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8",
       "https://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R01_MAKS241/variant.m3u8"
@@ -6535,6 +6868,7 @@
     "rank": 1329,
     "excluded": true,
     "checked": true,
+    "transliteration": "sochi live",
     "urls": [
       "http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8",
       "http://serv30.vintera.tv:8081/sochi/sochi_stream/chunks.m3u8"
@@ -6557,6 +6891,7 @@
     "rank": 35,
     "excluded": false,
     "checked": true,
+    "transliteration": "solntse",
     "urls": [
       "https://tv.mediacdn.ru/live/solntse/playlist.m3u8",
       "http://tv.mediacdn.ru/live/solntse/playlist.m3u8",
@@ -6584,6 +6919,7 @@
     "rank": 1331,
     "excluded": false,
     "checked": true,
+    "transliteration": "solovyov live",
     "urls": [
       "https://stream.smotrim.ru/hls2/solovievlive/playlist_6.m3u8"
     ],
@@ -6600,6 +6936,7 @@
     "rank": 1332,
     "excluded": false,
     "checked": true,
+    "transliteration": "songtv russia",
     "urls": [
       "https://mhd116.iptv2022.com/p/i-oM4YMPh0wbx7MowBPJfg,1688072422/streaming/songtvru/324/1/index.m3u8",
       "https://songtv.hls.iptvdc.com/web-russia/playlist.m3u8"
@@ -6619,6 +6956,7 @@
     "rank": 1333,
     "excluded": false,
     "checked": true,
+    "transliteration": "soyuz",
     "urls": [
       "https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8"
     ],
@@ -6637,6 +6975,7 @@
     "rank": 1334,
     "excluded": false,
     "checked": false,
+    "transliteration": "soyuzny",
     "urls": [
       "https://souzny.mediacdn.ru/cdn/souzny/playlist.m3u8",
       "http://178.124.179.122:8080/TRO/index.m3u8"
@@ -6656,6 +6995,7 @@
     "multiplex": true,
     "excluded": false,
     "checked": true,
+    "transliteration": "spas",
     "urls": [
       "https://tvspas.mediacdn.ru/cdn/spas/playlist.m3u8",
       "http://31.148.5.241/kanal_12/index.m3u8",
@@ -6677,6 +7017,7 @@
     "rank": 1336,
     "excluded": false,
     "checked": false,
+    "transliteration": "sportivnyy",
     "urls": [
       "https://live-3.otcnet.ru/sportivny/index.m3u8"
     ],
@@ -6693,6 +7034,7 @@
     "rank": 1337,
     "excluded": false,
     "checked": false,
+    "transliteration": "star cinema",
     "urls": [
       "https://mhd116.iptv2022.com/p/dPgeJAB1iXUd-bnTSFSteg,1688072412/streaming/star_cinema/324/1/index.m3u8",
       "https://okkotv-live.cdnvideo.ru/channel/Star_Cinema_HD/1080p.m3u8",
@@ -6712,6 +7054,7 @@
     "rank": 1338,
     "excluded": false,
     "checked": false,
+    "transliteration": "star family",
     "urls": [
       "https://mhd116.iptv2022.com/p/GmkSXTR1BVIIWNwb3ZbG_A,1688072412/streaming/star_family/324/1/index.m3u8",
       "https://okkotv-live.cdnvideo.ru/channel/Star_Family_HD/1080p.m3u8",
@@ -6733,6 +7076,7 @@
     "rank": 1339,
     "excluded": false,
     "checked": false,
+    "transliteration": "start air",
     "urls": [
       "https://okkotv-live.cdnvideo.ru/channel/START_Air_HD/1080p.m3u8",
       "http://176.118.197.101/START_AIR/index.m3u8",
@@ -6754,6 +7098,7 @@
     "rank": 1340,
     "excluded": false,
     "checked": false,
+    "transliteration": "start triumf",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/8a1d61e32a01b7103e8945eadc403feb3a9b75e4302db4f9c4bac1d083ccdbfc.png"
@@ -6768,6 +7113,7 @@
     "rank": 1341,
     "excluded": true,
     "checked": false,
+    "transliteration": "start world",
     "urls": [
       "https://okkotv-live.cdnvideo.ru/channel/START_World_HD/1080p.m3u8",
       "http://77.235.1.19:8000/play/a07l/index.m3u8",
@@ -6788,6 +7134,7 @@
     "rank": 1342,
     "excluded": true,
     "checked": true,
+    "transliteration": "strana fm",
     "urls": [
       "http://live.stranafm.cdnvideo.ru/stranafm/stranafm_hd.sdp/playlist.m3u8",
       "https://live-stranafm.cdnvideo.ru/stranafm/smil:stranafm.smil/playlist.m3u8"
@@ -6808,6 +7155,7 @@
     "rank": 1343,
     "excluded": true,
     "checked": false,
+    "transliteration": "sts kids",
     "urls": [
       "http://31.148.48.15/STS_Kids_HD/index.m3u8"
     ],
@@ -6824,6 +7172,7 @@
     "rank": 1344,
     "excluded": true,
     "checked": false,
+    "transliteration": "sts love",
     "urls": [
       "https://cdn4.skygo.mn/live/disk1/Fashion_TV/HLSv3-FTA/Fashion_TV.m3u8"
     ],
@@ -6839,6 +7188,7 @@
     "rank": 1345,
     "excluded": true,
     "checked": true,
+    "transliteration": "supergeroi",
     "urls": [
       "http://109.94.1.3:8080/132/index.m3u8",
       "http://31.148.48.15/Malish_TV/index.m3u8"
@@ -6858,6 +7208,7 @@
     "rank": 1346,
     "excluded": true,
     "checked": true,
+    "transliteration": "surgut 24",
     "urls": [
       "https://sitv.ru/vgtrk/stv.m3u8"
     ],
@@ -6876,6 +7227,7 @@
     "rank": 1347,
     "excluded": true,
     "checked": true,
+    "transliteration": "svoyo tv",
     "urls": [
       "https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8"
     ],
@@ -6894,6 +7246,7 @@
     "rank": 1348,
     "excluded": true,
     "checked": true,
+    "transliteration": "t24",
     "urls": [
       "http://178.134.1.158:8081/t24/index.m3u8"
     ],
@@ -6912,6 +7265,7 @@
     "rank": 1349,
     "excluded": true,
     "checked": true,
+    "transliteration": "tamyr",
     "urls": [
       "https://bsttv.bonus-tv.ru/cdn/tamyr/playlist.m3u8",
       "https://bstonline.mediacdn.ru/cdn/tamyr/playlist.m3u8"
@@ -6932,6 +7286,7 @@
     "rank": 1350,
     "excluded": true,
     "checked": false,
+    "transliteration": "tavriya",
     "urls": [
       "https://streaming.televizor-24-tochka.ru/live/24.m3u8"
     ],
@@ -6948,6 +7303,7 @@
     "rank": 1351,
     "excluded": true,
     "checked": false,
+    "transliteration": "teatr",
     "urls": [
       "http://31.148.48.15/Sochi_HD/index.m3u8"
     ],
@@ -6964,6 +7320,7 @@
     "rank": 1352,
     "excluded": true,
     "checked": false,
+    "transliteration": "telecafe",
     "urls": [
       "https://cdn4.skygo.mn/live/disk1/Telecafe/HLSv3-FTA/Telecafe.m3u8"
     ],
@@ -6980,6 +7337,7 @@
     "rank": 1353,
     "excluded": true,
     "checked": true,
+    "transliteration": "teledom",
     "urls": [
       "https://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8"
     ],
@@ -6998,6 +7356,7 @@
     "rank": 1354,
     "excluded": true,
     "checked": true,
+    "transliteration": "telekanal krasnodar",
     "urls": [
       "https://live-tvkrasnodar.cdnvideo.ru/tvkrasnodar/tvkrasnodar.sdp/playlist.m3u8"
     ],
@@ -7016,6 +7375,7 @@
     "rank": 1355,
     "excluded": true,
     "checked": false,
+    "transliteration": "teleputeshestviya",
     "urls": [
       "http://31.148.48.15/Teleputeshestviya/index.m3u8"
     ],
@@ -7032,6 +7392,7 @@
     "rank": 1356,
     "excluded": true,
     "checked": true,
+    "transliteration": "telplus",
     "urls": [
       "https://streaming.astrakhan.ru/telplushd/playlist.m3u8"
     ],
@@ -7050,6 +7411,7 @@
     "rank": 1357,
     "excluded": true,
     "checked": false,
+    "transliteration": "terra",
     "urls": [
       "https://okkotv-live.cdnvideo.ru/channel/NGC_HD/1080p.m3u8",
       "http://31.148.48.15/Terra_HD/index.m3u8",
@@ -7070,6 +7432,7 @@
     "rank": 1358,
     "excluded": false,
     "checked": true,
+    "transliteration": "the explorers",
     "urls": [
       "https://mhd116.iptv2022.com/p/GEviogaYV2pLcW2su-qPmw,1688072417/streaming/explorers/324/1/index.m3u8",
       "http://sc.id-tv.kz/ElArna.m3u8",
@@ -7088,6 +7451,7 @@
     "rank": 1359,
     "excluded": false,
     "checked": false,
+    "transliteration": "tiji",
     "urls": [
       "http://flussonic.linkintel.ru/tiji/index.m3u8",
       "https://live-3.otcnet.ru/Tiji/index.m3u8",
@@ -7110,6 +7474,7 @@
     "rank": 1360,
     "excluded": true,
     "checked": true,
+    "transliteration": "tkr",
     "urls": [
       "http://live.tkr.cdnvideo.ru/tkr/tkr.sdp/playlist.m3u8"
     ],
@@ -7128,6 +7493,7 @@
     "rank": 1361,
     "excluded": true,
     "checked": false,
+    "transliteration": "tnv-planet",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/a7eadf3b022feb23da6b47ba1f431a1c835da1606318d43c39a2b52336a9adaf.png"
@@ -7142,6 +7508,7 @@
     "rank": 1362,
     "excluded": true,
     "checked": true,
+    "transliteration": "tnv-tatarstan",
     "urls": [
       "https://user91229.clients-cdnnow.ru/hls/user91229_1.m3u8"
     ],
@@ -7160,6 +7527,7 @@
     "rank": 1363,
     "excluded": false,
     "checked": false,
+    "transliteration": "tochka otryva",
     "urls": [],
     "verifiedUrls": []
   },
@@ -7173,6 +7541,7 @@
     "rank": 1364,
     "excluded": false,
     "checked": false,
+    "transliteration": "tochka tv",
     "urls": [
       "http://31.148.48.15/Tochka_TV/index.m3u8"
     ],
@@ -7189,6 +7558,7 @@
     "rank": 1365,
     "excluded": true,
     "checked": true,
+    "transliteration": "tolk",
     "urls": [
       "http://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8"
     ],
@@ -7207,6 +7577,7 @@
     "rank": 1366,
     "excluded": true,
     "checked": true,
+    "transliteration": "tonus",
     "urls": [
       "http://194.143.148.28:8080/Mir24/index.m3u8"
     ],
@@ -7225,6 +7596,7 @@
     "rank": 1367,
     "excluded": true,
     "checked": true,
+    "transliteration": "tooku",
     "urls": [
       "http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8"
     ],
@@ -7243,6 +7615,7 @@
     "rank": 1368,
     "excluded": false,
     "checked": false,
+    "transliteration": "travel+adventure",
     "urls": [
       "https://mhd116.iptv2022.com/p/b_saeHbHGojmVOoVS5UiTQ,1688072417/streaming/travelhd/324/1/index.m3u8",
       "http://31.148.48.15/Travel_Adventure_HD/index.m3u8",
@@ -7265,6 +7638,7 @@
     "rank": 1369,
     "excluded": false,
     "checked": true,
+    "transliteration": "tsargrad tv",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/146c4a4cbdfbb4e53ad7e6f61e42a7bf1715203636952056774ba5f0e50ac1b8.png"
@@ -7281,6 +7655,7 @@
     "rank": 1370,
     "excluded": false,
     "checked": true,
+    "transliteration": "tv briks",
     "urls": [
       "http://185.23.80.23:8080/TVBRICS/index.m3u8"
     ],
@@ -7299,6 +7674,7 @@
     "rank": 1371,
     "excluded": false,
     "checked": true,
+    "transliteration": "tv pro",
     "urls": [
       "http://rtmp.tvpro-online.ru/hls/ch1.m3u8"
     ],
@@ -7317,6 +7693,7 @@
     "rank": 1372,
     "excluded": true,
     "checked": true,
+    "transliteration": "tv rain",
     "urls": [
       "https://wl.tvrain.tv/transcode/ngrp:ses_all/playlist.m3u8"
     ],
@@ -7334,6 +7711,7 @@
     "rank": 1373,
     "excluded": true,
     "checked": false,
+    "transliteration": "tvk",
     "urls": [
       "https://air.tvk6.ru/tvk24/playlist.m3u8"
     ],
@@ -7352,6 +7730,7 @@
     "rank": 1374,
     "excluded": false,
     "checked": true,
+    "transliteration": "tvoyo tv",
     "urls": [
       "http://tvoetv.space:8080/tvoetv/index.m3u8"
     ],
@@ -7372,6 +7751,7 @@
     "rank": 1375,
     "excluded": false,
     "checked": true,
+    "transliteration": "tvoyo tv yumor",
     "urls": [
       "http://tvoetv.space:8080/tvoetv_humor/index.m3u8"
     ],
@@ -7390,6 +7770,7 @@
     "rank": 1376,
     "excluded": true,
     "checked": true,
+    "transliteration": "ugra-tv",
     "urls": [
       "https://live-ugratv.cdnvideo.ru/ugratv/ugratv/playlist.m3u8"
     ],
@@ -7408,6 +7789,7 @@
     "rank": 1377,
     "excluded": true,
     "checked": true,
+    "transliteration": "univer tv",
     "urls": [
       "https://mhd116.iptv2022.com/p/k3s_kI8sPTFe_nx4BhNmYQ,1688072418/streaming/univertv/324/1/index.m3u8"
     ],
@@ -7426,6 +7808,7 @@
     "rank": 1378,
     "excluded": false,
     "checked": true,
+    "transliteration": "neizvestnaya rossiya",
     "urls": [
       "http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8",
       "https://cdn.ntv.ru/unknown_russia/playlist.m3u8"
@@ -7446,6 +7829,7 @@
     "rank": 1379,
     "excluded": true,
     "checked": true,
+    "transliteration": "ural 24",
     "urls": [
       "https://live-gtrk.smotrim.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8",
       "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/chelyabinsk/ural24-hd/index.m3u8",
@@ -7466,6 +7850,7 @@
     "rank": 1380,
     "excluded": false,
     "checked": false,
+    "transliteration": "v gostyakh u skazki",
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/7e0a103cd02a1f7363344fa5384be798616bf145256723f669e1634ad24a5057.png"
@@ -7480,6 +7865,7 @@
     "rank": 1381,
     "excluded": false,
     "checked": false,
+    "transliteration": "velvet. european movies",
     "urls": [
       "https://cdn.rostelekom-tv.xyz/live/LQ3j0n7j0Kq4OQm8.m3u8"
     ],
@@ -7496,6 +7882,7 @@
     "rank": 1382,
     "excluded": false,
     "checked": false,
+    "transliteration": "velvet. golden collection",
     "urls": [
       "https://cdn.rostelekom-tv.xyz/live/v804qFZr0QVQ1s9Z.m3u8"
     ],
@@ -7512,6 +7899,7 @@
     "rank": 1383,
     "excluded": false,
     "checked": false,
+    "transliteration": "velvet. mentovskiye serialy",
     "urls": [
       "https://cdn.rostelekom-tv.xyz/live/tWQ0ge9rspBQhRst.m3u8"
     ],
@@ -7528,6 +7916,7 @@
     "rank": 1384,
     "excluded": false,
     "checked": false,
+    "transliteration": "velvet. scary",
     "urls": [
       "https://cdn.rostelekom-tv.xyz/live/NImhIFLevxCbtcP-.m3u8"
     ],
@@ -7544,6 +7933,7 @@
     "rank": 1385,
     "excluded": false,
     "checked": false,
+    "transliteration": "velvet. series hits",
     "urls": [
       "https://cdn.rostelekom-tv.xyz/live/DeWr3Sgw1Aj2lJd0.m3u8"
     ],
@@ -7560,6 +7950,7 @@
     "rank": 1386,
     "excluded": false,
     "checked": false,
+    "transliteration": "velvet. sovetskoe kino",
     "urls": [
       "https://cdn.rostelekom-tv.xyz/live/nF4sFCa49nFPHSF_.m3u8"
     ],
@@ -7576,6 +7967,7 @@
     "rank": 1387,
     "excluded": false,
     "checked": false,
+    "transliteration": "velvet. svaty",
     "urls": [
       "https://cdn.rostelekom-tv.xyz/live/HSxyMqDlSVR54UTN.m3u8"
     ],
@@ -7592,6 +7984,7 @@
     "rank": 1388,
     "excluded": false,
     "checked": false,
+    "transliteration": "velvet. world series",
     "urls": [
       "https://cdn.rostelekom-tv.xyz/live/2RR44py-yGlIWQIp.m3u8"
     ],
@@ -7608,6 +8001,7 @@
     "rank": 1389,
     "excluded": true,
     "checked": false,
+    "transliteration": "vera 24",
     "urls": [
       "https://5f05e059699ae.streamlock.net/WEB_Vera24/ngrp:Vera24.stream-adaptive/playlist.m3u8"
     ],
@@ -7624,6 +8018,7 @@
     "rank": 1390,
     "excluded": true,
     "checked": false,
+    "transliteration": "verba",
     "urls": [],
     "verifiedUrls": []
   },
@@ -7637,6 +8032,7 @@
     "rank": 1391,
     "excluded": true,
     "checked": true,
+    "transliteration": "vesti fm",
     "urls": [
       "https://stream.smotrim.ru/hls2/vesti_fm/playlist_4.m3u8"
     ],
@@ -7655,6 +8051,7 @@
     "rank": 1392,
     "excluded": true,
     "checked": true,
+    "transliteration": "vetta 24",
     "urls": [
       "http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8"
     ],
@@ -7673,6 +8070,7 @@
     "rank": 1393,
     "excluded": false,
     "checked": false,
+    "transliteration": "viju explore",
     "urls": [
       "http://92.100.39.32:2289/play/a096/index.m3u8"
     ],
@@ -7689,6 +8087,7 @@
     "rank": 1394,
     "excluded": false,
     "checked": false,
+    "transliteration": "viju history",
     "urls": [
       "http://178.124.179.122:8080/HistoryHD/index.m3u8",
       "http://92.100.39.32:2289/play/a097/index.m3u8"
@@ -7706,6 +8105,7 @@
     "rank": 1395,
     "excluded": false,
     "checked": false,
+    "transliteration": "viju nature",
     "urls": [
       "http://92.100.39.32:2289/play/a098/index.m3u8"
     ],
@@ -7722,6 +8122,7 @@
     "rank": 1396,
     "excluded": false,
     "checked": false,
+    "transliteration": "viju tv1000 action",
     "urls": [
       "http://178.217.72.66:8080/TV_1000_Action/index.m3u8",
       "http://92.100.39.32:2289/play/a094/index.m3u8"
@@ -7739,6 +8140,7 @@
     "rank": 1397,
     "excluded": false,
     "checked": true,
+    "transliteration": "viju+ sport",
     "urls": [
       "http://178.134.1.158:8081/viasatsport/index.m3u8",
       "http://31.148.5.241/Viasat_Sport/index.m3u8",
@@ -7759,6 +8161,7 @@
     "rank": 1398,
     "excluded": false,
     "checked": false,
+    "transliteration": "vital drive",
     "urls": [
       "https://autopilot.catcast.tv/content/37909/index.m3u8"
     ],
@@ -7775,6 +8178,7 @@
     "rank": 1399,
     "excluded": true,
     "checked": true,
+    "transliteration": "vitrina tv",
     "urls": [
       "https://live-11cinema.cdnvideo.ru/11cinema/11cinema/playlist.m3u8"
     ],
@@ -7793,6 +8197,7 @@
     "rank": 1400,
     "excluded": true,
     "checked": true,
+    "transliteration": "viva russia",
     "urls": [
       "https://hls.goodgame.ru/hls/180805.m3u8",
       "https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8",
@@ -7818,6 +8223,7 @@
     "rank": 1401,
     "excluded": false,
     "checked": true,
+    "transliteration": "vkus",
     "urls": [
       "http://178.134.1.158:8081/vkus/index.m3u8"
     ],
@@ -7838,6 +8244,7 @@
     "rank": 1402,
     "excluded": false,
     "checked": true,
+    "transliteration": "vmeste-rf",
     "urls": [
       "https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8",
       "https://streaming.thestream.cyou/live/7006.m3u8"
@@ -7857,6 +8264,7 @@
     "rank": 1403,
     "excluded": true,
     "checked": true,
+    "transliteration": "volga",
     "urls": [
       "http://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Volga/hls/1920x1080@4504/playlist.m3u8",
       "https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R03_VOLGA/variant.m3u8"
@@ -7877,6 +8285,7 @@
     "multiplex": true,
     "excluded": false,
     "checked": true,
+    "transliteration": "volgograd 24",
     "urls": [
       "https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8",
       "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/volgograd/russia1-hd/index.m3u8",
@@ -7897,6 +8306,7 @@
     "rank": 1405,
     "excluded": false,
     "checked": false,
+    "transliteration": "volleyball",
     "urls": [
       "https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8"
     ],
@@ -7913,6 +8323,7 @@
     "rank": 1406,
     "excluded": true,
     "checked": true,
+    "transliteration": "vostok 24",
     "urls": [
       "https://live-gtrk.smotrim.ru/vgtrk/vladivostok/vostok24-hd/index.m3u8"
     ],
@@ -7931,6 +8342,7 @@
     "rank": 1407,
     "excluded": true,
     "checked": false,
+    "transliteration": "vremya",
     "urls": [
       "https://cdn4.skygo.mn/live/disk1/Vremya/HLSv3-FTA/Vremya.m3u8",
       "http://88.212.15.50/live/test_vremya/playlist.m3u8"
@@ -7950,6 +8362,7 @@
     "rank": 1408,
     "excluded": false,
     "checked": true,
+    "transliteration": "yapervyy",
     "urls": [
       "https://yaroslavl.mediacdn.ru/cdn/pervyaroslavsk/playlist.m3u8"
     ],
@@ -7968,6 +8381,7 @@
     "rank": 1409,
     "excluded": true,
     "checked": true,
+    "transliteration": "yuvelirochka",
     "urls": [
       "https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8"
     ],
@@ -7986,6 +8400,7 @@
     "rank": 1410,
     "excluded": true,
     "checked": false,
+    "transliteration": "za! tv",
     "urls": [
       "https://streaming.televizor-24-tochka.ru/live/25.m3u8"
     ],
@@ -8004,6 +8419,7 @@
     "rank": 1411,
     "excluded": false,
     "checked": true,
+    "transliteration": "zagorodnaya zhizn",
     "urls": [
       "http://185.57.68.33/40/index.m3u8",
       "http://195.26.83.96:7007/play/10/index.m3u8"
@@ -8023,6 +8439,7 @@
     "rank": 1412,
     "excluded": true,
     "checked": true,
+    "transliteration": "zapad 24",
     "urls": [
       "https://live-gtrk.smotrim.ru/vgtrk/kaliningrad/zapad24-hd/index.m3u8",
       "https://vgtrkregion-reg.cdnvideo.ru/vgtrk/kaliningrad/russia1-hd/index.m3u8"
@@ -8042,6 +8459,7 @@
     "rank": 1413,
     "excluded": false,
     "checked": false,
+    "transliteration": "zdorovoe tv",
     "urls": [
       "http://31.148.48.15/Zdorovoe_TV/index.m3u8"
     ],
@@ -8058,6 +8476,7 @@
     "rank": 1414,
     "excluded": false,
     "checked": false,
+    "transliteration": "zhivaya planeta",
     "urls": [
       "http://31.148.48.15/Zhivaya_Planeta/index.m3u8"
     ],
@@ -8074,6 +8493,7 @@
     "rank": 1415,
     "excluded": false,
     "checked": false,
+    "transliteration": "zhivi!",
     "urls": [
       "http://31.148.48.15/Zhivi/index.m3u8"
     ],
@@ -8090,6 +8510,7 @@
     "rank": 1416,
     "excluded": false,
     "checked": false,
+    "transliteration": "zoo tv",
     "urls": [
       "http://31.148.48.15/Zoo_TV/index.m3u8"
     ],
@@ -8106,6 +8527,7 @@
     "rank": 1417,
     "excluded": false,
     "checked": false,
+    "transliteration": "zoopark",
     "urls": [],
     "verifiedUrls": []
   },
@@ -8122,6 +8544,7 @@
     "rank": 1418,
     "excluded": false,
     "checked": true,
+    "transliteration": "zvezda plyus hd",
     "urls": [
       "http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8"
     ],
