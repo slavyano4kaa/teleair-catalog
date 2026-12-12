@@ -849,6 +849,7 @@
     "aliases": [],
     "category": "Новости",
     "cardColor": "#064ac1",
+    "iptvId": "RTRPlaneta.ru",
     "rank": 24,
     "excluded": false,
     "checked": true,
@@ -1343,6 +1344,7 @@
     "aliases": [],
     "category": "Детские",
     "cardColor": "#151820",
+    "iptvId": "Detskimir.ru",
     "rank": 1040,
     "excluded": false,
     "checked": false,
@@ -1358,15 +1360,21 @@
   },
   {
     "number": 41,
-    "name": "Уникум",
-    "aliases": [],
+    "name": "Детский",
+    "aliases": [
+      "Уникум",
+      "Unikum"
+    ],
     "category": "Детские",
     "cardColor": "#151820",
-    "iptvId": "Unikum.ru",
+    "iptvId": "Detskiy.ru",
+    "iptvAliases": [
+      "Unikum.ru"
+    ],
     "rank": 1041,
     "excluded": false,
     "checked": false,
-    "transliteration": "unikum",
+    "transliteration": "detskiy",
     "urls": [
       "https://mhd116.iptv2022.com/p/_uxwkF7_xPv-pkaz99KYXQ,1688072414/streaming/detskiy/324/1/index.m3u8",
       "http://31.148.48.15/Detskiy/index.m3u8",
@@ -1376,7 +1384,7 @@
       "http://92.100.39.32:2289/play/a03s/index.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/a763ce26c208723e72210851a66a9ac2d301c44b8843da91052bed3a75baf5dd.png"
+    "image": "logos/437354188840cb25684d065c37528a981e2926dcbee0f4cc87b4b761769655af.png"
   },
   {
     "number": 42,
@@ -1681,6 +1689,7 @@
     "aliases": [],
     "category": "Спорт",
     "cardColor": "#151820",
+    "iptvId": "MatchFutbol1.ru",
     "rank": 1054,
     "excluded": false,
     "checked": false,
@@ -1704,6 +1713,7 @@
     "aliases": [],
     "category": "Спорт",
     "cardColor": "#151820",
+    "iptvId": "MatchFutbol2.ru",
     "rank": 1055,
     "excluded": false,
     "checked": false,
@@ -1727,6 +1737,7 @@
     "aliases": [],
     "category": "Спорт",
     "cardColor": "#151820",
+    "iptvId": "MatchFutbol3.ru",
     "rank": 1056,
     "excluded": false,
     "checked": false,
@@ -1770,6 +1781,7 @@
     "aliases": [],
     "category": "Спорт",
     "cardColor": "#151820",
+    "iptvId": "Futbolnyy.ru",
     "rank": 1058,
     "excluded": false,
     "checked": false,
@@ -5523,24 +5535,29 @@
   },
   {
     "number": 258,
-    "name": "НТВ Стиль",
+    "name": "НТВ Стиль жизни",
     "aliases": [
+      "НТВ Стиль",
+      "NTVStyle",
       "NTV Style"
     ],
     "category": "Развлекательные",
     "cardColor": "#222b3a",
-    "iptvId": "NTVStyle.ru",
+    "iptvId": "NTVStilzhizn.ru",
+    "iptvAliases": [
+      "NTVStyle.ru"
+    ],
     "rank": 1258,
     "excluded": false,
     "checked": true,
-    "transliteration": "ntv stil",
+    "transliteration": "ntv stil zhizni",
     "urls": [
       "https://cdn.ntv.ru/th_style/playlist.m3u8"
     ],
     "verifiedUrls": [
       "https://cdn.ntv.ru/th_style/playlist.m3u8"
     ],
-    "image": "logos/8cae35d19866a731201d79f34cfce08345d8f58dcbf87bb24c93fc3c6660bbd4.png"
+    "image": "logos/fc7b9914b00bbbec4f26590c7922fe9fec4f08505204dc50fa67a2505eac76ce.png"
   },
   {
     "number": 259,
@@ -7808,17 +7825,22 @@
   },
   {
     "number": 378,
-    "name": "Неизвестная Россия",
+    "name": "НТВ Неизвестная Россия",
     "aliases": [
+      "Неизвестная Россия",
+      "UnknownRussia",
       "Unknown Russia"
     ],
     "category": "Развлекательные",
     "cardColor": "#222b3a",
-    "iptvId": "UnknownRussia.ru",
+    "iptvId": "NTVUnknownRussia.ru",
+    "iptvAliases": [
+      "UnknownRussia.ru"
+    ],
     "rank": 1378,
     "excluded": false,
     "checked": true,
-    "transliteration": "neizvestnaya rossiya",
+    "transliteration": "ntv neizvestnaya rossiya",
     "urls": [
       "http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8",
       "https://cdn.ntv.ru/unknown_russia/playlist.m3u8"
