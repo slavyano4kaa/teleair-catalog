@@ -7073,8 +7073,9 @@
     "category": "Развлекательные",
     "cardColor": "#242222",
     "iptvId": "SolovyovLive.ru",
+    "playbackPrimary": "https://stream.smotrim.ru/hls2/solovievlive/playlist_3.m3u8",
     "rank": 1331,
-    "excluded": true,
+    "excluded": false,
     "checked": true,
     "transliteration": "solovyov live",
     "urls": [
