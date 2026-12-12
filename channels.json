@@ -2143,7 +2143,7 @@
     "iptvId": "5minuttishiny.ru",
     "playbackPrimary": "https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8",
     "rank": 1073,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "5 minut tishiny",
     "urls": [
@@ -2651,7 +2651,7 @@
     "iptvId": "Balabol.ru",
     "playbackPrimary": "https://cdn-dvr.ntv.ru/Balabol/index.m3u8",
     "rank": 1099,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "balabol",
     "urls": [
@@ -3144,7 +3144,7 @@
     "iptvId": "CityEdenAutoGid.ru",
     "playbackPrimary": "https://cityeden.catcast.tv/content/47515/index.m3u8",
     "rank": 1726,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "avtogid",
     "urls": [
@@ -3164,7 +3164,7 @@
     "iptvId": "CityEdenBirmaPlay.ru",
     "playbackPrimary": "https://cityeden.catcast.tv/content/34364/index.m3u8",
     "rank": 1727,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "birma play",
     "urls": [
@@ -3184,7 +3184,7 @@
     "iptvId": "CityEdenClassicMusic.ru",
     "playbackPrimary": "https://cityeden.catcast.tv/content/47400/index.m3u8",
     "rank": 1728,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "city eden classic music",
     "urls": [
@@ -3204,7 +3204,7 @@
     "iptvId": "CityEdenKinoAction.ru",
     "playbackPrimary": "https://cityeden.catcast.tv/content/41333/index.m3u8",
     "rank": 1729,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "city eden kinoaction",
     "urls": [
@@ -3224,7 +3224,7 @@
     "iptvId": "CityEdenKinoArt.ru",
     "playbackPrimary": "https://cityeden.catcast.tv/content/38398/index.m3u8",
     "rank": 1730,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "city eden kinoart",
     "urls": [
@@ -3244,7 +3244,7 @@
     "iptvId": "CityEdenKinoAsia.ru",
     "playbackPrimary": "https://cityeden.catcast.tv/content/34393/index.m3u8",
     "rank": 1731,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "city eden kinoasia",
     "urls": [
@@ -3264,7 +3264,7 @@
     "iptvId": "CityEdenKinoDetektiv.ru",
     "playbackPrimary": "https://cityeden.catcast.tv/content/41327/index.m3u8",
     "rank": 1732,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "city eden kinodetektiv",
     "urls": [
@@ -3284,7 +3284,7 @@
     "iptvId": "CityEdenKinoDok.ru",
     "playbackPrimary": "https://cityeden.catcast.tv/content/38354/index.m3u8",
     "rank": 1733,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "city eden kinodok",
     "urls": [
@@ -3304,7 +3304,7 @@
     "iptvId": "CityEdenKinoDrama.ru",
     "playbackPrimary": "https://cityeden.catcast.tv/content/45269/index.m3u8",
     "rank": 1734,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "city eden kinodrama",
     "urls": [
@@ -3324,7 +3324,7 @@
     "iptvId": "CityEdenKinoFantastika.ru",
     "playbackPrimary": "https://cityeden.catcast.tv/content/45268/index.m3u8",
     "rank": 1735,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "city eden kinofantastika",
     "urls": [
@@ -3344,7 +3344,7 @@
     "iptvId": "CityEdenKinoKlassika.ru",
     "playbackPrimary": "https://cityeden.catcast.tv/content/34185/index.m3u8",
     "rank": 1736,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "city eden kinoklassika",
     "urls": [
@@ -3364,7 +3364,7 @@
     "iptvId": "CityEdenKinoKomediya.ru",
     "playbackPrimary": "https://cityeden.catcast.tv/content/41331/index.m3u8",
     "rank": 1737,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "city eden kinokomediya",
     "urls": [
@@ -3384,7 +3384,7 @@
     "iptvId": "CityEdenKinoMistika.ru",
     "playbackPrimary": "https://cityeden.catcast.tv/content/40783/index.m3u8",
     "rank": 1738,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "city eden kinomistika",
     "urls": [
@@ -3421,7 +3421,7 @@
     "iptvId": "CityEdenMedZdrav.ru",
     "playbackPrimary": "https://cityeden.catcast.tv/content/47519/index.m3u8",
     "rank": 1740,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "city eden medzdrav",
     "urls": [
@@ -3441,7 +3441,7 @@
     "iptvId": "CityEdenPlay.ru",
     "playbackPrimary": "https://cityeden.catcast.tv/content/34100/index.m3u8",
     "rank": 1741,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "city eden play",
     "urls": [
@@ -3461,7 +3461,7 @@
     "iptvId": "CityEdenReceptyGurmana.ru",
     "playbackPrimary": "https://cityeden.catcast.tv/content/47516/index.m3u8",
     "rank": 1742,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "city eden recepty gurmana",
     "urls": [
@@ -3481,7 +3481,7 @@
     "iptvId": "CityEdenSirtakiTV.ru",
     "playbackPrimary": "https://cityeden.catcast.tv/content/46421/index.m3u8",
     "rank": 1743,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "city eden sirtaki tv",
     "urls": [
@@ -3501,7 +3501,7 @@
     "iptvId": "CityEdenTeleNovella.ru",
     "playbackPrimary": "https://cityeden.catcast.tv/content/46209/index.m3u8",
     "rank": 1744,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "city eden telenovella",
     "urls": [
@@ -3521,7 +3521,7 @@
     "iptvId": "CityEdenTV.ru",
     "playbackPrimary": "https://cityeden.catcast.tv/content/34246/index.m3u8",
     "rank": 1745,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "city eden tv",
     "urls": [
@@ -4007,7 +4007,7 @@
     "name": "FON TV",
     "aliases": [],
     "category": "Развлекательные",
-    "cardColor": "#151820",
+    "cardColor": "#CB0C00",
     "iptvId": "FONTV.ru",
     "playbackPrimary": "https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8",
     "rank": 1171,
@@ -4019,7 +4019,7 @@
       "https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/1cdef739689732c574a9a0be0958e668c0e041ae926485f28a5bc5ebc9ebad94.png"
+    "image": "logos/9ce11594b751c46daacf7206feb9338c11ef2bd66c637dc5512fe265fc3781ee.png"
   },
   {
     "number": 172,
@@ -5260,8 +5260,10 @@
   },
   {
     "number": 238,
-    "name": "Muzhskoy HD",
-    "aliases": [],
+    "name": "Мужской HD",
+    "aliases": [
+      "Muzhskoy HD"
+    ],
     "category": "Музыка",
     "cardColor": "#151820",
     "iptvId": "Muzhskoy.ru",
@@ -5399,7 +5401,7 @@
     "iptvId": "Nevskiy.ru",
     "playbackPrimary": "https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8",
     "rank": 1245,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "nevskiy",
     "urls": [
@@ -5957,7 +5959,7 @@
     "iptvId": "Perviyotdel.ru",
     "playbackPrimary": "https://cdn-dvr.ntv.ru/Perviy_otdel/index.m3u8",
     "rank": 1274,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "perviy otdel",
     "urls": [
@@ -5975,7 +5977,7 @@
     "iptvId": "Pes.ru",
     "playbackPrimary": "https://cdn-dvr.ntv.ru/Pes/index.m3u8",
     "rank": 1275,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "pes",
     "urls": [
@@ -6694,7 +6696,7 @@
     "iptvId": "Shef.ru",
     "playbackPrimary": "https://cdn-dvr.ntv.ru/Shef/index.m3u8",
     "rank": 1313,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "shef",
     "urls": [
@@ -6772,7 +6774,7 @@
     "iptvId": "Skorayapomoshch.ru",
     "playbackPrimary": "https://cdn-dvr.ntv.ru/Skoraja_pomosh/index.m3u8",
     "rank": 1317,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "skoraya pomoshch",
     "urls": [
@@ -6783,10 +6785,12 @@
   },
   {
     "number": 318,
-    "name": "Smotrim 100% Detskoe",
-    "aliases": [],
+    "name": "Смотрим 100% Детское",
+    "aliases": [
+      "Smotrim 100% Detskoe"
+    ],
     "category": "Развлекательные",
-    "cardColor": "#222b3a",
+    "cardColor": "#247700",
     "iptvId": "Smotrim100Detskoe.ru",
     "playbackPrimary": "https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8",
     "rank": 1318,
@@ -6801,14 +6805,16 @@
       "https://stream.smotrim.ru/hls2/fasttv05/playlist_3.m3u8",
       "https://stream.smotrim.ru/hls/fasttv05/playlist_3.m3u8"
     ],
-    "image": "logos/117db98a9efb0941e4309ca9b1ab4f4b180a025a2aaa36a9c9658feece88517c.png"
+    "image": "logos/af09df580cd2d4d66606ccd6b98b80b8a1e4d4d9adeee673ba274d8d446d2164.png"
   },
   {
     "number": 319,
-    "name": "Smotrim 100% Fakty",
-    "aliases": [],
+    "name": "Смотрим 100% Факты",
+    "aliases": [
+      "Smotrim 100% Fakty"
+    ],
     "category": "Развлекательные",
-    "cardColor": "#222b3a",
+    "cardColor": "#6200B9",
     "iptvId": "Smotrim100Fakty.ru",
     "playbackPrimary": "https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8",
     "rank": 1319,
@@ -6823,14 +6829,16 @@
       "https://stream.smotrim.ru/hls2/fasttv06/playlist_3.m3u8",
       "https://stream.smotrim.ru/hls/fasttv06/playlist_3.m3u8"
     ],
-    "image": "logos/1ae1cb9c4f1365f14f2a40c9995cbcafc7b8d1786a0fdeefc04d0352e11d6c46.png"
+    "image": "logos/38931c824a5a2a805096e66e85ffd870f81d317d0f7ea716c594bbd31e833d0b.png"
   },
   {
     "number": 320,
-    "name": "Smotrim 100% Gorkogo",
-    "aliases": [],
+    "name": "Смотрим 100% Горького",
+    "aliases": [
+      "Smotrim 100% Gorkogo"
+    ],
     "category": "Развлекательные",
-    "cardColor": "#222b3a",
+    "cardColor": "#770D30",
     "iptvId": "Smotrim100Gorkogo.ru",
     "playbackPrimary": "https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8",
     "rank": 1320,
@@ -6843,34 +6851,38 @@
     "verifiedUrls": [
       "https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8"
     ],
-    "image": "logos/86bbd4364b7395e7097d2c90d7833b1dfc16a74d5f7b41a179f52035aafb8d5b.png"
+    "image": "logos/ef9c071096b8b60f48c3e7fc54cf37b0fa8c657d7f2248a200f86d5aea1648be.png"
   },
   {
     "number": 321,
-    "name": "Smotrim 100% k 1",
-    "aliases": [],
+    "name": "Смотрим 100% к одному",
+    "aliases": [
+      "Smotrim 100% k 1"
+    ],
     "category": "Развлекательные",
-    "cardColor": "#222b3a",
+    "cardColor": "#A93D25",
     "iptvId": "Smotrim100k1.ru",
     "playbackPrimary": "https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8",
     "rank": 1321,
     "excluded": false,
     "checked": true,
-    "transliteration": "smotrim 100% k 1",
+    "transliteration": "smotrim 100% k odnomu",
     "urls": [
       "https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8"
     ],
     "verifiedUrls": [
       "https://stream.smotrim.ru/hls2/fasttv08/playlist_2.m3u8"
     ],
-    "image": "logos/735cacf5b14ac4d6469ecf87612b2898536796badeaa56d8342a0df491941d3b.png"
+    "image": "logos/5c4bf6c70340183406762c4c5feafb6a66f3f278dfba7485a99864476ee930de.png"
   },
   {
     "number": 322,
-    "name": "Smotrim 100% Klassika",
-    "aliases": [],
+    "name": "Смотрим 100% Классика",
+    "aliases": [
+      "Smotrim 100% Klassika"
+    ],
     "category": "Развлекательные",
-    "cardColor": "#222b3a",
+    "cardColor": "#AD4600",
     "iptvId": "Smotrim100Klassika.ru",
     "playbackPrimary": "https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8",
     "rank": 1322,
@@ -6885,14 +6897,16 @@
       "https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8",
       "https://stream.smotrim.ru/hls/fasttv03/playlist_3.m3u8"
     ],
-    "image": "logos/cf09acdf65d62550a7dffd80d1140e54d55ba69daba60efeeb8ddf0fcd52ada1.png"
+    "image": "logos/accfeb1696badff7dd59fd5f9a3142e5a8acf92c8e9cae79731647c87bf1eb84.png"
   },
   {
     "number": 323,
-    "name": "Smotrim 100% Lyubov",
-    "aliases": [],
+    "name": "Смотрим 100% Любовь",
+    "aliases": [
+      "Smotrim 100% Lyubov"
+    ],
     "category": "Развлекательные",
-    "cardColor": "#222b3a",
+    "cardColor": "#AA005F",
     "iptvId": "Smotrim100Lyubov.ru",
     "playbackPrimary": "https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8",
     "rank": 1323,
@@ -6907,14 +6921,16 @@
       "https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8",
       "https://stream.smotrim.ru/hls/fasttv01/playlist_2.m3u8"
     ],
-    "image": "logos/ff33268b0b209d5acec1af0e895957e0c4b0b1440e5c1b45db4ccb2446a81f79.png"
+    "image": "logos/fab0a4689995588d2bb5c84d2b43c3a1f1f7e376da0e1a3383582edfb64c6d9d.png"
   },
   {
     "number": 324,
-    "name": "Smotrim 100% Muzhskoe",
-    "aliases": [],
+    "name": "Смотрим 100% Мужское",
+    "aliases": [
+      "Smotrim 100% Muzhskoe"
+    ],
     "category": "Музыка",
-    "cardColor": "#222b3a",
+    "cardColor": "#083DAB",
     "iptvId": "Smotrim100Muzhskoe.ru",
     "playbackPrimary": "https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8",
     "rank": 1324,
@@ -6929,14 +6945,16 @@
       "https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8",
       "https://stream.smotrim.ru/hls/fasttv02/playlist_3.m3u8"
     ],
-    "image": "logos/e2c4152338fbb1b424f1b635a6885d64fb3eb6bf1feba3cb578e4718445b2210.png"
+    "image": "logos/f0f4472e2b273f5e875f182737734edb859dd61411b0bc57edbe879666b3da73.png"
   },
   {
     "number": 325,
-    "name": "Smotrim 100% Prazdnik",
-    "aliases": [],
+    "name": "Смотрим 100% Праздник",
+    "aliases": [
+      "Smotrim 100% Prazdnik"
+    ],
     "category": "Развлекательные",
-    "cardColor": "#222b3a",
+    "cardColor": "#9D5800",
     "iptvId": "Smotrim100Prazdnik.ru",
     "playbackPrimary": "https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8",
     "rank": 1325,
@@ -6951,27 +6969,29 @@
       "https://stream.smotrim.ru/hls2/fasttv04/playlist_3.m3u8",
       "https://stream.smotrim.ru/hls/fasttv04/playlist_3.m3u8"
     ],
-    "image": "logos/8f50a1377caec8a168ebf11b6b1f3b2f50f3ac7202c03df660e64eeb71d7bad8.png"
+    "image": "logos/7a8253800804537b9ac7d7b26408c73cd3125384b18d7ac73f41cfa991842be2.png"
   },
   {
     "number": 326,
-    "name": "Smotrim 100% Talk-show",
-    "aliases": [],
+    "name": "Смотрим 100% Ток-шоу",
+    "aliases": [
+      "Smotrim 100% Talk-show"
+    ],
     "category": "Развлекательные",
-    "cardColor": "#222b3a",
+    "cardColor": "#AE0018",
     "iptvId": "Smotrim100Talkshow.ru",
     "playbackPrimary": "https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8",
     "rank": 1326,
     "excluded": false,
     "checked": true,
-    "transliteration": "smotrim 100% talk-show",
+    "transliteration": "smotrim 100% tok-shou",
     "urls": [
       "https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8"
     ],
     "verifiedUrls": [
       "https://stream.smotrim.ru/hls2/fasttv09/playlist_3.m3u8"
     ],
-    "image": "logos/81dd8cc2b781277605e061117aa5d3843c2bc5870dc7ef628128dc28e6d50ff9.png"
+    "image": "logos/4411c1e0cdabefb1534fd25dea65bbb6fefda8406bea4c5f661ba098ce334d5f.png"
   },
   {
     "number": 327,
@@ -6984,7 +7004,7 @@
     "iptvId": "SmotrimChestnyyDetektiv.ru",
     "playbackPrimary": "https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/playlist.m3u8",
     "rank": 1327,
-    "excluded": false,
+    "excluded": true,
     "checked": true,
     "transliteration": "chestnyy detektiv",
     "urls": [
@@ -8255,7 +8275,7 @@
     "name": "viju History",
     "aliases": [],
     "category": "Развлекательные",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "vijuHistory.ru",
     "playbackPrimary": "http://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8",
     "rank": 1394,
@@ -8274,7 +8294,7 @@
     "name": "viju Nature",
     "aliases": [],
     "category": "Развлекательные",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "vijuNature.ru",
     "playbackPrimary": "https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8",
     "rank": 1395,
@@ -8292,7 +8312,7 @@
     "name": "viju TV1000 action",
     "aliases": [],
     "category": "Развлекательные",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "vijuTV1000action.ru",
     "playbackPrimary": "https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8",
     "rank": 1396,
@@ -8473,25 +8493,27 @@
     "verifiedUrls": [
       "https://live-gtrk.smotrim.ru/vgtrk/volgograd/volgograd24-hd/index.m3u8"
     ],
-    "image": "logos/f14b46cdebc908a18c6565b89b0588f93d557be777f4786e47b34af8f740f20d.png"
+    "image": "logos/bbf77e79cd131a95cc451d4a1d96afeaac1623eb7b37d80620cc1e3ac782249c.png"
   },
   {
     "number": 405,
-    "name": "Volleyball",
-    "aliases": [],
+    "name": "Волейбол",
+    "aliases": [
+      "Volleyball"
+    ],
     "category": "Развлекательные",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "Volleyball.ru",
     "playbackPrimary": "https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8",
     "rank": 1405,
     "excluded": false,
     "checked": true,
-    "transliteration": "volleyball",
+    "transliteration": "voleybol",
     "urls": [
       "https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8"
     ],
     "verifiedUrls": [],
-    "image": "logos/afa4d4a6dad42e00bd6d974d54781b6488fd153698547ee87b5df1af879a2bb6.png"
+    "image": "logos/0f0f055f1784873634d3fa0a1e1266f483f2a6992e746ba270ca42045b91df16.png"
   },
   {
     "number": 406,
@@ -8608,7 +8630,7 @@
     "verifiedUrls": [
       "http://185.57.68.33/40/index.m3u8"
     ],
-    "image": "logos/fb854dedcc6bd0b8ac76b57b492915909fc711e7b2362af9a4a132c7f1d47872.png"
+    "image": "logos/5046a8ad44350150c2c984dc5bcbe7b33be18121bae7359ddf1bb3be597fb9ba.png"
   },
   {
     "number": 412,
