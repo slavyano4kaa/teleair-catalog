@@ -4050,7 +4050,7 @@
     "name": "FashionTV",
     "aliases": [],
     "category": "Развлекательные",
-    "cardColor": "#222b3a",
+    "cardColor": "#FFFFFF",
     "iptvId": "FashionTV.ru",
     "playbackPrimary": "http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8",
     "rank": 1169,
@@ -4066,7 +4066,8 @@
     ],
     "verifiedUrls": [
       "http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8"
-    ]
+    ],
+    "image": "logos/73906854d1d2c279b7ace202cf422090230587ee96ea12d67a831562129dfc4a.png"
   },
   {
     "number": 170,
