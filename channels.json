@@ -1741,7 +1741,10 @@
       "https://est1.varcdn.top/m3/tracks-v1a1/mono.m3u8",
       "http://92.100.39.32:2289/play/a07h/index.m3u8"
     ],
-    "verifiedUrls": []
+    "verifiedUrls": [],
+    "hdCandidates": [
+      "http://176.100.46.245:90/matchfootball3/index.m3u8"
+    ]
   },
   {
     "number": 57,
@@ -1891,6 +1894,10 @@
     ],
     "verifiedUrls": [
       "http://185.121.1.163:8083/THTMusic/index.m3u8"
+    ],
+    "hdCandidates": [
+      "https://tntm.mediacdn.ru/cdn/tntmusic/index.m3u8",
+      "https://cdn-01.bonus-tv.ru/tntmusic/index.m3u8"
     ],
     "image": "logos/d785e213834c1a0c3d7a149bb93dff6bcb2e4eac0e53f73d2a1b283086b177b8.png"
   },
@@ -3775,6 +3782,9 @@
       "https://s7.iptv-24.net/1439/playlist.m3u8"
     ],
     "verifiedUrls": [],
+    "hdCandidates": [
+      "http://178.134.1.158:8081/eurosport/index.m3u8"
+    ],
     "image": "logos/acbf3836120e698e48f0307b181525b8fd7ffc630b28998ff8c5a3aada8f4361.png"
   },
   {
