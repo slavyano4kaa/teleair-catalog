@@ -8734,5 +8734,37 @@
       "http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8"
     ],
     "image": "logos/9ae87b2e781155d63464048d6863b6594678e64e83053660c63f9e997977205d.png"
+  },
+  {
+    "number": 419,
+    "name": "Cartoon Network",
+    "aliases": [
+      "Картун Нетворк"
+    ],
+    "category": "Детские",
+    "cardColor": "#FFFFFF",
+    "rank": 10000,
+    "excluded": true,
+    "antennaOnly": true,
+    "transliteration": "cartoon network",
+    "urls": [],
+    "verifiedUrls": [],
+    "image": "logos/1f7f2fe728ce93f90983f07ec4dc7ba71d0713e38fc59d7a68b75c6ef8c796eb.png"
+  },
+  {
+    "number": 420,
+    "name": "Nickelodeon",
+    "aliases": [
+      "Никелодеон"
+    ],
+    "category": "Детские",
+    "cardColor": "#241A16",
+    "rank": 10000,
+    "excluded": true,
+    "antennaOnly": true,
+    "transliteration": "nickelodeon",
+    "urls": [],
+    "verifiedUrls": [],
+    "image": "logos/aa1e529edc88e14f87a190eac3f763b5d433862d3697e20b24bda6eb371da065.png"
   }
 ]
