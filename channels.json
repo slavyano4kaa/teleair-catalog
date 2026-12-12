@@ -705,7 +705,7 @@
     "verifiedUrls": [
       "http://178.134.1.158:8081/U/index.m3u8"
     ],
-    "image": "logos/812775468893fa42b88f9d7f445c9218cca22595d1f4b9ebe9e394ec1039a0fd.png"
+    "image": "logos/bde1e5824e2bb3defaad44ffed60058fffaf69bef4fe011a2b806a4cc2b16f4b.png"
   },
   {
     "number": 16,
@@ -885,7 +885,7 @@
     "name": "ТВ-21",
     "aliases": [],
     "category": "Кино",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "TV21.ru",
     "playbackPrimary": "https://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R01_TV21PLUS/variant.m3u8",
     "rank": 1021,
@@ -1032,7 +1032,7 @@
     "name": "Киносерия",
     "aliases": [],
     "category": "Кино",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "Kinoseriya.ru",
     "rank": 1027,
     "excluded": true,
@@ -1546,14 +1546,15 @@
     "verifiedUrls": [],
     "antennaOnly": true,
     "antennaPending": false,
-    "image": "logos/1898015e9791a0bd230ab0efe63a043752fe9678df083beeb51fdd5d74537f12.png"
+    "image": "logos/1898015e9791a0bd230ab0efe63a043752fe9678df083beeb51fdd5d74537f12.png",
+    "russianAudio": true
   },
   {
     "number": 46,
     "name": "National Geographic",
     "aliases": [],
     "category": "Познавательные",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "NationalGeographic.ru",
     "rank": 1046,
     "excluded": true,
@@ -1568,14 +1569,16 @@
     ],
     "verifiedUrls": [],
     "antennaOnly": true,
-    "antennaPending": false
+    "antennaPending": false,
+    "russianAudio": true,
+    "image": "logos/6e4eed6e9d267909ed4981d882a37569bb445c63509d4519ec6a1d488edddff9.png"
   },
   {
     "number": 47,
     "name": "Animal Planet",
     "aliases": [],
     "category": "Познавательные",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "rank": 1047,
     "excluded": true,
     "checked": false,
@@ -1589,7 +1592,9 @@
     ],
     "verifiedUrls": [],
     "antennaOnly": true,
-    "antennaPending": false
+    "antennaPending": false,
+    "russianAudio": true,
+    "image": "logos/ca77113800b6720e7e4434d0b45f1dc15c6ffaa3f81d451ae2b5e7cd89bb8c38.png"
   },
   {
     "number": 48,
@@ -2420,7 +2425,7 @@
     "name": "Amedia Hit",
     "aliases": [],
     "category": "Развлекательные",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "AmediaHit.ru",
     "rank": 1085,
     "excluded": true,
@@ -2446,7 +2451,7 @@
     "name": "Amedia Premium",
     "aliases": [],
     "category": "Развлекательные",
-    "cardColor": "#151820",
+    "cardColor": "#FFFFFF",
     "iptvId": "AmediaPremium.ru",
     "rank": 1086,
     "excluded": true,
