@@ -8912,7 +8912,11 @@
     "image": "logos/1f7f2fe728ce93f90983f07ec4dc7ba71d0713e38fc59d7a68b75c6ef8c796eb.png",
     "playbackPrimary": "http://45.132.87.69:8080/cartoon_network/index.m3u8",
     "checked": true,
-    "russianAudio": true
+    "russianAudio": true,
+    "antennaTitles": [
+      "Cartoon Network HD",
+      "Cartoon Network CEE Ukraine"
+    ]
   },
   {
     "number": 420,
