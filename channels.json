@@ -8936,5 +8936,27 @@
     "urls": [],
     "verifiedUrls": [],
     "image": "logos/aa1e529edc88e14f87a190eac3f763b5d433862d3697e20b24bda6eb371da065.png"
+  },
+  {
+    "number": 421,
+    "name": "Nick Jr.",
+    "category": "Детские",
+    "rank": 5,
+    "cardColor": "#151820",
+    "antennaOnly": true,
+    "antennaPending": false,
+    "excluded": true,
+    "russianAudio": true,
+    "aliases": [
+      "Ник Джуниор"
+    ],
+    "antennaTitles": [
+      "Nick Jr",
+      "Nick Jr.",
+      "Nick Jr HD",
+      "Nick Jr. HD"
+    ],
+    "urls": [],
+    "image": "logos/879f3072c55d601d967b87794636dbc6e4701bec5a993df2578b4ee7a71af158.png"
   }
 ]
