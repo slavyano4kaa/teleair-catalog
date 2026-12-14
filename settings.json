@@ -1,3 +1,4 @@
 {
-  "useAntenna": true
+  "useAntenna": true,
+  "playbackRoutes": {}
 }
